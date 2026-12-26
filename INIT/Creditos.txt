@@ -1,6 +1,10 @@
 *******************************
-***  Argentum Online Libre  ***
+***        Arkhan AO        ***
 *******************************
+
+Basado en el codigo libre de
+Argentum Online y AO Libre.
+Gracias a todos sus autores:
 
 Programacion:
 * Recox

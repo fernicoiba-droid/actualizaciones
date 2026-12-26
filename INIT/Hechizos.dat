@@ -101,7 +101,7 @@ PropioMsg=Te has devuelto la movilidad.
 TargetMsg=te ha devuelto la movilidad.
 HechizeroMsg=Le has devuelto la movilidad a
 [HECHIZO11]
-Desc=Encanto sagrado que te permitirá devolver la vida a los difuntos. Esta increíble habilidad fue enseñada personalmente por el mismo Gulfas Morgolock al otrora Rey de los hombres en las remotas épocas del Árbol Blanco. Su aprendizaje no es fácil y su utilización resulta muy desgastante, pero sin dudas es una de las piezas más importantes de la magia de las tierras del Argentum.
+Desc=Encanto sagrado que te permitirá devolver la vida a los difuntos. Esta increíble habilidad fue enseñada personalmente por el mismo Gulfas Morgolock al otrora Rey de los hombres en las remotas épocas del Árbol Blanco. Su aprendizaje no es fácil y su utilización resulta muy desgastante, pero sin dudas es una de las piezas más importantes de la magia de las tierras de Arkhan.
 PalabrasMagicas=AHIL KNÄ XÄR
 Nombre=Resucitar
 MinSkill=75
@@ -221,7 +221,7 @@ PropioMsg=
 TargetMsg=
 HechizeroMsg=Llamado a Uhkrul.
 [HECHIZO23]
-Desc=Éste es uno de los hechizos de daño más poderoso de todo el Argentum. Al controlarlo podrás manipular las fuerzas de la naturaleza de modo tal que del cielo mismo caiga una fuerte descarga de electricidad sobre el objetivo. El daño que provoca en sus vícitimas puede ser mortal frente a principiantes o aprendices.
+Desc=Éste es uno de los hechizos de daño más poderoso de todo Arkhan. Al controlarlo podrás manipular las fuerzas de la naturaleza de modo tal que del cielo mismo caiga una fuerte descarga de electricidad sobre el objetivo. El daño que provoca en sus vícitimas puede ser mortal frente a principiantes o aprendices.
 PalabrasMagicas=T'HY KOOOL
 Nombre=Descarga Eléctrica
 MinSkill=85

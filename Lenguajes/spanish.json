@@ -939,7 +939,7 @@
         "TEXTO": "Tu version no es la actual, Deseas ejecutar el actualizador?."
     },
     "OTRO_CLIENTE_ABIERTO": {
-        "TEXTO": "Argentum Online ya esta ejecutandose! No es posible ejecutar otra instancia del juego. Haga click en Aceptar para salir."
+        "TEXTO": "Arkhan AO ya esta ejecutandose! No es posible ejecutar otra instancia del juego. Haga click en Aceptar para salir."
     },
     "BUSCA_SERVIDORES": {
         "TEXTO": "Buscando servidores...",
@@ -990,7 +990,7 @@
         ]
     },
     "BIENVENIDO": {
-        "TEXTO": "Bienvenido a Argentum Online!",
+        "TEXTO": "Bienvenido a Arkhan AO!",
         "COLOR": [
             255,
             255,
@@ -1061,7 +1061,7 @@
         "TEXTO": "Es sumamente importante que ingreses una direccion de correo electronico valida, ya que en el caso de perder la password de tu personaje, se te enviara cuando lo requieras, a esa direccion."
     },
     "AYUDA_CREARPJ_NOMBREPJ": {
-        "TEXTO": "Se cuidadoso al seleccionar el nombre de tu personaje. Argentum es un juego de rol, un mundo magico y fantastico, y si seleccionas un nombre obsceno o con connotacion politica, los administradores borraran tu personaje y no habra ninguna posibilidad de recuperarlo."
+        "TEXTO": "Se cuidadoso al seleccionar el nombre de tu personaje. Arkhan AO es un juego de rol, un mundo magico y fantastico, y si seleccionas un nombre obsceno o con connotacion politica, los administradores borraran tu personaje y no habra ninguna posibilidad de recuperarlo."
     },
     "AYUDA_CREARPJ_ATRIBUTOS": {
         "TEXTO": "Son las cualidades que definen tu personaje. Generalmente se los llama [DADOS]. (Ver Tirar Dados)"
@@ -1193,7 +1193,7 @@
         "TEXTO": "Crear Cuenta"
     },
     "BTN_CREAR_SERVER": {
-        "TEXTO": "Crear Server"
+        "TEXTO": "Dungeons"
     },
     "BTN_MANUAL": {
         "TEXTO": "Manual"
@@ -1208,7 +1208,7 @@
         "TEXTO": "Recordarme"
     },
     "LBL_FORO": {
-        "TEXTO": "Ver Foro"
+        "TEXTO": "Ver Wiki"
     },
     "BTN_SALIR": {
         "TEXTO": "Salir"
@@ -1250,7 +1250,7 @@
         "TEXTO": "Reportar Bug"
     },
     "BTN_REPORTAR_BUG_MESSAGE": {
-        "TEXTO": "Si reportas un bug que no este en la lista de reportados, te vamos a obsequiar algo. Es muy simple tan solo una captura de pantalla explicando lo que sucede."
+        "TEXTO": "Para reportar un error escribi en el juego /_BUG seguido de lo que paso: en que mapa, que estabas haciendo y a que hora. Si es un error nuevo, te vamos a obsequiar algo."
     },
     "BTN_RECORD_VIDEO_DESCARGAR_APLICACION": {
         "TEXTO": "Se descargara la aplicacion FFMPEG para poder hacer uso del mismo para grabar. Desea continuar? Por favor tenga en cuenta que el juego estara inactivo mientras la descarga del mismo este se este realizando"
@@ -1262,10 +1262,10 @@
         "TEXTO": "Fin Video"
     },
     "BTN_RECORD_VIDEO_MESSAGE": {
-        "TEXTO": "Si vas a grabar a alguien que este haciendo abuso del juego con algun hack o cheat grabalo y subilo a youtube o a la red social que quieras con el hashtag #ao-libre #ao-libre-cheater y comparti con nosotros el link en Discord para poder ayudar a la comunidad."
+        "TEXTO": "Si vas a grabar a alguien que este haciendo abuso del juego con algun hack o cheat grabalo y subilo a youtube o a la red social que quieras con el hashtag #ArkhanAO #ArkhanAO-tramposo y comparti con nosotros el link en Discord para poder ayudar a la comunidad."
     },
     "BTN_RECORD_VIDEO_MESSAGE_FINISH": {
-        "TEXTO": "Se guardo video correctamente en la carpeta Videos. Recorda subirlo con el hashtag #ao-libre."
+        "TEXTO": "Se guardo video correctamente en la carpeta Videos. Recorda subirlo con el hashtag #ArkhanAO."
     },
     "LBL_OPCIONES": {
         "TEXTO": "Opciones"
@@ -1871,7 +1871,7 @@
         "TEXTO": "No puedes moverte mientras estas viajando a tu ciudad..."
     },
     "FRM_MAPA_TEXTO" : {
-        "TEXTO": "Mapa de Argentum Online, Presione Arriba y Abajo para cambiar entre mapa global / laberintos. Presione cualquier otra tecla para salir."
+        "TEXTO": "Mapa de Arkhan AO, Presione Arriba y Abajo para cambiar entre mapa global / laberintos. Presione cualquier otra tecla para salir."
     },
     "MENSAJE_ERRORES_LOG_CARPETA": {
         "TEXTO": "Errores fueron encontrados y se pusieron en el archivo Errores.log. Por favor envia el contenido de este archivo a los desarrolladores con el boton reporte de errores asi ayudas a mejorar el juego.",
