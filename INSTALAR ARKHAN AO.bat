@@ -44,6 +44,8 @@ set "SYS=%SystemRoot%\SysWOW64"
 if not exist "%SYS%\regsvr32.exe" set "SYS=%SystemRoot%\System32"
 set "MAL="
 if not exist "%SYS%\msvbvm60.dll" set "MAL=msvbvm60.dll"
+rem dx8vb.dll no se puede registrar si falta d3dxof.dll
+if not exist "%SYS%\d3dxof.dll" copy /y "%DEST%\d3dxof.dll" "%SYS%\d3dxof.dll" >nul
 call :Registrar "%DEST%\librerias\RICHTX32.OCX" RICHTX32.OCX
 call :Registrar "%DEST%\MSCOMCTL.OCX" MSCOMCTL.OCX
 call :Registrar "%DEST%\DX8VB.DLL" dx8vb.dll
