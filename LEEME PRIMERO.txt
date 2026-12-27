@@ -1,0 +1,16 @@
+ARKHAN AO - CÓMO INSTALAR
+
+1. Extraé el zip: clic derecho > Extraer todo.
+2. Entrá a la carpeta nueva y abrí "INSTALAR ARKHAN AO".
+3. Windows pide permiso. Elegí "Sí".
+4. Cuando diga LISTO, abrí "Arkhan AO" desde el escritorio.
+
+El juego queda en C:\Arkhan AO y se actualiza solo cada vez que lo abrís.
+
+SI WINDOWS MUESTRA "PROTEGIÓ SU PC"
+Es porque el juego es nuevo y no tiene una firma comercial.
+Bajalo solamente desde la web oficial: https://fernicoiba-droid.github.io/
+Si lo bajaste de ahí y querés seguir: "Más información" > "Ejecutar de todas formas".
+
+NO TE ANDA
+Escribinos por Discord con una captura: https://discord.gg/5urVR3WyyZ
