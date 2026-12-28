@@ -1,0 +1,21 @@
+name: Armar instalador
+on:
+  push:
+    branches: [instalador]
+permissions:
+  contents: write
+jobs:
+  armar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: inst}
+      - uses: actions/checkout@v4
+        with: {path: juego, ref: main}
+      - run: sudo apt-get update -q && sudo apt-get install -y -q wixl msitools
+      - run: python3 inst/armar.py juego ${{ github.run_number }}
+      - name: Publicar
+        env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}"}
+        run: |
+          gh release delete instalador --yes --cleanup-tag || true
+          gh release create instalador InstalarArkhanAO.msi --target main --latest --title "Instalador de Arkhan AO" --notes "Baja InstalarArkhanAO.msi y abrilo. El juego se actualiza solo."

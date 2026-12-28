@@ -1,0 +1,2619 @@
+{
+"Software\\\\Classes\\\\DIRECT.D3DX8.0": [
+"@=\"Biblioteca auxiliar D3D de DirectX8\""
+],
+"Software\\\\Classes\\\\Interface\\\\{14716737-3005-4758-896F-B48D001929A5}": [
+"@=\"DirectPlay8LobbyClient\""
+],
+"Software\\\\Classes\\\\Interface\\\\{14716737-3005-4758-896F-B48D001929A5}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{14716737-3005-4758-896F-B48D001929A5}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{14716737-3005-4758-896F-B48D001929A5}\\\\TypeLib": [
+"@=\"{E1211242-8E94-11D1-8808-00C04FC2C603}\"",
+"\"Version\"=\"1.0\""
+],
+"Software\\\\Classes\\\\Interface\\\\{1EFB6594-857C-11D1-B16A-00C0F0283628}": [
+"@=\"ITabStrip\""
+],
+"Software\\\\Classes\\\\Interface\\\\{1EFB6594-857C-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{1EFB6594-857C-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{1EFB6594-857C-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{1EFB6595-857C-11D1-B16A-00C0F0283628}": [
+"@=\"ITabStripEvents\""
+],
+"Software\\\\Classes\\\\Interface\\\\{1EFB6595-857C-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{1EFB6595-857C-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{1EFB6595-857C-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{1EFB6597-857C-11D1-B16A-00C0F0283628}": [
+"@=\"ITabs\""
+],
+"Software\\\\Classes\\\\Interface\\\\{1EFB6597-857C-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{1EFB6597-857C-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{1EFB6597-857C-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{1EFB6599-857C-11D1-B16A-00C0F0283628}": [
+"@=\"ITab\""
+],
+"Software\\\\Classes\\\\Interface\\\\{1EFB6599-857C-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{1EFB6599-857C-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{1EFB6599-857C-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{2334D2B1-713E-11CF-8AE5-00AA00C00905}": [
+"@=\"IVBDataObject\""
+],
+"Software\\\\Classes\\\\Interface\\\\{2334D2B1-713E-11CF-8AE5-00AA00C00905}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{2334D2B1-713E-11CF-8AE5-00AA00C00905}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{2334D2B1-713E-11CF-8AE5-00AA00C00905}\\\\TypeLib": [
+"@=\"{3B7C8863-D78F-101B-B9B5-04021C009402}\"",
+"\"Version\"=\"1.2\""
+],
+"Software\\\\Classes\\\\Interface\\\\{2334D2B3-713E-11CF-8AE5-00AA00C00905}": [
+"@=\"IVBDataObjectFiles\""
+],
+"Software\\\\Classes\\\\Interface\\\\{2334D2B3-713E-11CF-8AE5-00AA00C00905}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{2334D2B3-713E-11CF-8AE5-00AA00C00905}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{2334D2B3-713E-11CF-8AE5-00AA00C00905}\\\\TypeLib": [
+"@=\"{3B7C8863-D78F-101B-B9B5-04021C009402}\"",
+"\"Version\"=\"1.2\""
+],
+"Software\\\\Classes\\\\Interface\\\\{26AE5141-8010-46EA-861C-F9FC0F8B61D9}": [
+"@=\"DirectPlayVoiceEvent8\""
+],
+"Software\\\\Classes\\\\Interface\\\\{26AE5141-8010-46EA-861C-F9FC0F8B61D9}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{26AE5141-8010-46EA-861C-F9FC0F8B61D9}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{26AE5141-8010-46EA-861C-F9FC0F8B61D9}\\\\TypeLib": [
+"@=\"{E1211242-8E94-11D1-8808-00C04FC2C603}\"",
+"\"Version\"=\"1.0\""
+],
+"Software\\\\Classes\\\\Interface\\\\{2C247F21-8591-11D1-B16A-00C0F0283628}": [
+"@=\"IImageList\""
+],
+"Software\\\\Classes\\\\Interface\\\\{2C247F21-8591-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{2C247F21-8591-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{2C247F21-8591-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{2C247F22-8591-11D1-B16A-00C0F0283628}": [
+"@=\"ImageListEvents\""
+],
+"Software\\\\Classes\\\\Interface\\\\{2C247F22-8591-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{2C247F22-8591-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{2C247F22-8591-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{2C247F24-8591-11D1-B16A-00C0F0283628}": [
+"@=\"IImages\""
+],
+"Software\\\\Classes\\\\Interface\\\\{2C247F24-8591-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{2C247F24-8591-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{2C247F24-8591-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{2C247F26-8591-11D1-B16A-00C0F0283628}": [
+"@=\"IImage\""
+],
+"Software\\\\Classes\\\\Interface\\\\{2C247F26-8591-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{2C247F26-8591-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{2C247F26-8591-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{35053A20-8589-11D1-B16A-00C0F0283628}": [
+"@=\"IProgressBar\""
+],
+"Software\\\\Classes\\\\Interface\\\\{35053A20-8589-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{35053A20-8589-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{35053A20-8589-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{35053A21-8589-11D1-B16A-00C0F0283628}": [
+"@=\"IProgressBarEvents\""
+],
+"Software\\\\Classes\\\\Interface\\\\{35053A21-8589-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{35053A21-8589-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{35053A21-8589-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{3B7C8862-D78F-101B-B9B5-04021C009402}": [
+"@=\"DRichTextEvents\""
+],
+"Software\\\\Classes\\\\Interface\\\\{3B7C8862-D78F-101B-B9B5-04021C009402}\\\\ProxyStubClsid": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{3B7C8862-D78F-101B-B9B5-04021C009402}\\\\ProxyStubClsid32": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{3B7C8862-D78F-101B-B9B5-04021C009402}\\\\TypeLib": [
+"@=\"{3B7C8863-D78F-101B-B9B5-04021C009402}\"",
+"\"Version\"=\"1.2\""
+],
+"Software\\\\Classes\\\\Interface\\\\{66833FE4-8583-11D1-B16A-00C0F0283628}": [
+"@=\"IToolbar\""
+],
+"Software\\\\Classes\\\\Interface\\\\{66833FE4-8583-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{66833FE4-8583-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{66833FE4-8583-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{66833FE5-8583-11D1-B16A-00C0F0283628}": [
+"@=\"IToolbarEvents\""
+],
+"Software\\\\Classes\\\\Interface\\\\{66833FE5-8583-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{66833FE5-8583-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{66833FE5-8583-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{66833FE7-8583-11D1-B16A-00C0F0283628}": [
+"@=\"IButtons\""
+],
+"Software\\\\Classes\\\\Interface\\\\{66833FE7-8583-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{66833FE7-8583-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{66833FE7-8583-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{66833FE9-8583-11D1-B16A-00C0F0283628}": [
+"@=\"IButton\""
+],
+"Software\\\\Classes\\\\Interface\\\\{66833FE9-8583-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{66833FE9-8583-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{66833FE9-8583-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{66833FEB-8583-11D1-B16A-00C0F0283628}": [
+"@=\"IButtonMenus\""
+],
+"Software\\\\Classes\\\\Interface\\\\{66833FEB-8583-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{66833FEB-8583-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{66833FEB-8583-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{66833FED-8583-11D1-B16A-00C0F0283628}": [
+"@=\"IButtonMenu\""
+],
+"Software\\\\Classes\\\\Interface\\\\{66833FED-8583-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{66833FED-8583-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{66833FED-8583-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{859321D0-3FD1-11CF-8981-00AA00688B10}": [
+"@=\"IOLEObjects\""
+],
+"Software\\\\Classes\\\\Interface\\\\{859321D0-3FD1-11CF-8981-00AA00688B10}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{859321D0-3FD1-11CF-8981-00AA00688B10}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{859321D0-3FD1-11CF-8981-00AA00688B10}\\\\TypeLib": [
+"@=\"{3B7C8863-D78F-101B-B9B5-04021C009402}\"",
+"\"Version\"=\"1.2\""
+],
+"Software\\\\Classes\\\\Interface\\\\{8E3867A1-8586-11D1-B16A-00C0F0283628}": [
+"@=\"IStatusBar\""
+],
+"Software\\\\Classes\\\\Interface\\\\{8E3867A1-8586-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{8E3867A1-8586-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{8E3867A1-8586-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{8E3867A2-8586-11D1-B16A-00C0F0283628}": [
+"@=\"IStatusBarEvents\""
+],
+"Software\\\\Classes\\\\Interface\\\\{8E3867A2-8586-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{8E3867A2-8586-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{8E3867A2-8586-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{8E3867A4-8586-11D1-B16A-00C0F0283628}": [
+"@=\"IPanels\""
+],
+"Software\\\\Classes\\\\Interface\\\\{8E3867A4-8586-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{8E3867A4-8586-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{8E3867A4-8586-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{8E3867AA-8586-11D1-B16A-00C0F0283628}": [
+"@=\"IPanel\""
+],
+"Software\\\\Classes\\\\Interface\\\\{8E3867AA-8586-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{8E3867AA-8586-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{8E3867AA-8586-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{9F76FF0F-8E92-11D1-1515-00C04FC2C313}": [
+"@=\"DirectPlayVoiceServer8\""
+],
+"Software\\\\Classes\\\\Interface\\\\{9F76FF0F-8E92-11D1-1515-00C04FC2C313}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{9F76FF0F-8E92-11D1-1515-00C04FC2C313}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{9F76FF0F-8E92-11D1-1515-00C04FC2C313}\\\\TypeLib": [
+"@=\"{E1211242-8E94-11D1-8808-00C04FC2C603}\"",
+"\"Version\"=\"1.0\""
+],
+"Software\\\\Classes\\\\Interface\\\\{9F76FF0F-8E92-11D1-1515-00C04FC2C314}": [
+"@=\"DirectPlayVoiceTest8\""
+],
+"Software\\\\Classes\\\\Interface\\\\{9F76FF0F-8E92-11D1-1515-00C04FC2C314}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{9F76FF0F-8E92-11D1-1515-00C04FC2C314}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{9F76FF0F-8E92-11D1-1515-00C04FC2C314}\\\\TypeLib": [
+"@=\"{E1211242-8E94-11D1-8808-00C04FC2C603}\"",
+"\"Version\"=\"1.0\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F049-858B-11D1-B16A-00C0F0283628}": [
+"@=\"IListView\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F049-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F049-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F049-858B-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F04A-858B-11D1-B16A-00C0F0283628}": [
+"@=\"ListViewEvents\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F04A-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F04A-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F04A-858B-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F04C-858B-11D1-B16A-00C0F0283628}": [
+"@=\"IListItems\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F04C-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F04C-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F04C-858B-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F04E-858B-11D1-B16A-00C0F0283628}": [
+"@=\"IListItem\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F04E-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F04E-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F04E-858B-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F050-858B-11D1-B16A-00C0F0283628}": [
+"@=\"IColumnHeaders\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F050-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F050-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F050-858B-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F051-858B-11D1-B16A-00C0F0283628}": [
+"@=\"IColumnHeader\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F051-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F051-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F051-858B-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F053-858B-11D1-B16A-00C0F0283628}": [
+"@=\"IListSubItems\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F053-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F053-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F053-858B-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F055-858B-11D1-B16A-00C0F0283628}": [
+"@=\"IListSubItem\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F055-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F055-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{BDD1F055-858B-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{C74190B4-8589-11D1-B16A-00C0F0283628}": [
+"@=\"ITreeView\""
+],
+"Software\\\\Classes\\\\Interface\\\\{C74190B4-8589-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{C74190B4-8589-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{C74190B4-8589-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{C74190B5-8589-11D1-B16A-00C0F0283628}": [
+"@=\"ITreeViewEvents\""
+],
+"Software\\\\Classes\\\\Interface\\\\{C74190B5-8589-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{C74190B5-8589-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{C74190B5-8589-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{C74190B7-8589-11D1-B16A-00C0F0283628}": [
+"@=\"INodes\""
+],
+"Software\\\\Classes\\\\Interface\\\\{C74190B7-8589-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{C74190B7-8589-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{C74190B7-8589-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{C74190B8-8589-11D1-B16A-00C0F0283628}": [
+"@=\"INode\""
+],
+"Software\\\\Classes\\\\Interface\\\\{C74190B8-8589-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{C74190B8-8589-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{C74190B8-8589-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{C8A3DC00-8593-11D1-B16A-00C0F0283628}": [
+"@=\"IControls\""
+],
+"Software\\\\Classes\\\\Interface\\\\{C8A3DC00-8593-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{C8A3DC00-8593-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{C8A3DC00-8593-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{D1CA9B18-9ED2-43B5-8759-7A5C892D4C5C}": [
+"@=\"DirectXEvent8\""
+],
+"Software\\\\Classes\\\\Interface\\\\{D1CA9B18-9ED2-43B5-8759-7A5C892D4C5C}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{D1CA9B18-9ED2-43B5-8759-7A5C892D4C5C}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{D1CA9B18-9ED2-43B5-8759-7A5C892D4C5C}\\\\TypeLib": [
+"@=\"{E1211242-8E94-11D1-8808-00C04FC2C603}\"",
+"\"Version\"=\"1.0\""
+],
+"Software\\\\Classes\\\\Interface\\\\{DD9DA660-8594-11D1-B16A-00C0F0283628}": [
+"@=\"IComboItem\""
+],
+"Software\\\\Classes\\\\Interface\\\\{DD9DA660-8594-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{DD9DA660-8594-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{DD9DA660-8594-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{DD9DA662-8594-11D1-B16A-00C0F0283628}": [
+"@=\"IComboItems\""
+],
+"Software\\\\Classes\\\\Interface\\\\{DD9DA662-8594-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{DD9DA662-8594-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{DD9DA662-8594-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{DD9DA664-8594-11D1-B16A-00C0F0283628}": [
+"@=\"IImageCombo\""
+],
+"Software\\\\Classes\\\\Interface\\\\{DD9DA664-8594-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{DD9DA664-8594-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{DD9DA664-8594-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{DD9DA665-8594-11D1-B16A-00C0F0283628}": [
+"@=\"DImageComboEvents\""
+],
+"Software\\\\Classes\\\\Interface\\\\{DD9DA665-8594-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{DD9DA665-8594-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{DD9DA665-8594-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{E9A5593C-CAB0-11D1-8C0B-0000F8754DA1}": [
+"@=\"IRichText\""
+],
+"Software\\\\Classes\\\\Interface\\\\{E9A5593C-CAB0-11D1-8C0B-0000F8754DA1}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{E9A5593C-CAB0-11D1-8C0B-0000F8754DA1}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{E9A5593C-CAB0-11D1-8C0B-0000F8754DA1}\\\\TypeLib": [
+"@=\"{3B7C8863-D78F-101B-B9B5-04021C009402}\"",
+"\"Version\"=\"1.2\""
+],
+"Software\\\\Classes\\\\Interface\\\\{ED117630-4090-11CF-8981-00AA00688B10}": [
+"@=\"IOLEObject\""
+],
+"Software\\\\Classes\\\\Interface\\\\{ED117630-4090-11CF-8981-00AA00688B10}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{ED117630-4090-11CF-8981-00AA00688B10}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{ED117630-4090-11CF-8981-00AA00688B10}\\\\TypeLib": [
+"@=\"{3B7C8863-D78F-101B-B9B5-04021C009402}\"",
+"\"Version\"=\"1.2\""
+],
+"Software\\\\Classes\\\\Interface\\\\{EF390476-6EA0-4AD3-9EA3-768DCB68038D}": [
+"@=\"DirectPlay8LobbiedApplication\""
+],
+"Software\\\\Classes\\\\Interface\\\\{EF390476-6EA0-4AD3-9EA3-768DCB68038D}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{EF390476-6EA0-4AD3-9EA3-768DCB68038D}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{EF390476-6EA0-4AD3-9EA3-768DCB68038D}\\\\TypeLib": [
+"@=\"{E1211242-8E94-11D1-8808-00C04FC2C603}\"",
+"\"Version\"=\"1.0\""
+],
+"Software\\\\Classes\\\\Interface\\\\{F08DF952-8592-11D1-B16A-00C0F0283628}": [
+"@=\"ISlider\""
+],
+"Software\\\\Classes\\\\Interface\\\\{F08DF952-8592-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{F08DF952-8592-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{F08DF952-8592-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{F08DF953-8592-11D1-B16A-00C0F0283628}": [
+"@=\"ISliderEvents\""
+],
+"Software\\\\Classes\\\\Interface\\\\{F08DF953-8592-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{F08DF953-8592-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{F08DF953-8592-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Interface\\\\{F794A01F-2A0D-46A8-9CEF-D5678A413BEF}": [
+"@=\"DirectPlay8LobbyEvent\""
+],
+"Software\\\\Classes\\\\Interface\\\\{F794A01F-2A0D-46A8-9CEF-D5678A413BEF}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{F794A01F-2A0D-46A8-9CEF-D5678A413BEF}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{F794A01F-2A0D-46A8-9CEF-D5678A413BEF}\\\\TypeLib": [
+"@=\"{E1211242-8E94-11D1-8808-00C04FC2C603}\"",
+"\"Version\"=\"1.0\""
+],
+"Software\\\\Classes\\\\Interface\\\\{F9DCCD1D-E6B9-45ED-B3E2-C32414C71FA4}": [
+"@=\"DirectPlay8Event\""
+],
+"Software\\\\Classes\\\\Interface\\\\{F9DCCD1D-E6B9-45ED-B3E2-C32414C71FA4}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{F9DCCD1D-E6B9-45ED-B3E2-C32414C71FA4}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Interface\\\\{F9DCCD1D-E6B9-45ED-B3E2-C32414C71FA4}\\\\TypeLib": [
+"@=\"{E1211242-8E94-11D1-8808-00C04FC2C603}\"",
+"\"Version\"=\"1.0\""
+],
+"Software\\\\Classes\\\\MSComctlLib.ImageComboCtl": [
+"@=\"Microsoft ImageComboBox Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\MSComctlLib.ImageComboCtl\\\\CLSID": [
+"@=\"{DD9DA666-8594-11D1-B16A-00C0F0283628}\""
+],
+"Software\\\\Classes\\\\MSComctlLib.ImageComboCtl\\\\CurVer": [
+"@=\"MSComctlLib.ImageComboCtl.2\""
+],
+"Software\\\\Classes\\\\MSComctlLib.ImageComboCtl.2": [
+"@=\"Microsoft ImageComboBox Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\MSComctlLib.ImageComboCtl.2\\\\CLSID": [
+"@=\"{DD9DA666-8594-11D1-B16A-00C0F0283628}\""
+],
+"Software\\\\Classes\\\\MSComctlLib.ImageListCtrl": [
+"@=\"Microsoft ImageList Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\MSComctlLib.ImageListCtrl\\\\CLSID": [
+"@=\"{2C247F23-8591-11D1-B16A-00C0F0283628}\""
+],
+"Software\\\\Classes\\\\MSComctlLib.ImageListCtrl\\\\CurVer": [
+"@=\"MSComctlLib.ImageListCtrl.2\""
+],
+"Software\\\\Classes\\\\MSComctlLib.ImageListCtrl.2": [
+"@=\"Microsoft ImageList Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\MSComctlLib.ImageListCtrl.2\\\\CLSID": [
+"@=\"{2C247F23-8591-11D1-B16A-00C0F0283628}\""
+],
+"Software\\\\Classes\\\\MSComctlLib.ListViewCtrl": [
+"@=\"Microsoft ListView Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\MSComctlLib.ListViewCtrl\\\\CLSID": [
+"@=\"{BDD1F04B-858B-11D1-B16A-00C0F0283628}\""
+],
+"Software\\\\Classes\\\\MSComctlLib.ListViewCtrl\\\\CurVer": [
+"@=\"MSComctlLib.ListViewCtrl.2\""
+],
+"Software\\\\Classes\\\\MSComctlLib.ListViewCtrl.2": [
+"@=\"Microsoft ListView Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\MSComctlLib.ListViewCtrl.2\\\\CLSID": [
+"@=\"{BDD1F04B-858B-11D1-B16A-00C0F0283628}\""
+],
+"Software\\\\Classes\\\\MSComctlLib.ProgCtrl": [
+"@=\"Microsoft ProgressBar Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\MSComctlLib.ProgCtrl\\\\CLSID": [
+"@=\"{35053A22-8589-11D1-B16A-00C0F0283628}\""
+],
+"Software\\\\Classes\\\\MSComctlLib.ProgCtrl\\\\CurVer": [
+"@=\"MSComctlLib.ProgCtrl.2\""
+],
+"Software\\\\Classes\\\\MSComctlLib.ProgCtrl.2": [
+"@=\"Microsoft ProgressBar Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\MSComctlLib.ProgCtrl.2\\\\CLSID": [
+"@=\"{35053A22-8589-11D1-B16A-00C0F0283628}\""
+],
+"Software\\\\Classes\\\\MSComctlLib.SBarCtrl": [
+"@=\"Microsoft StatusBar Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\MSComctlLib.SBarCtrl\\\\CLSID": [
+"@=\"{8E3867A3-8586-11D1-B16A-00C0F0283628}\""
+],
+"Software\\\\Classes\\\\MSComctlLib.SBarCtrl\\\\CurVer": [
+"@=\"MSComctlLib.SBarCtrl.2\""
+],
+"Software\\\\Classes\\\\MSComctlLib.SBarCtrl.2": [
+"@=\"Microsoft StatusBar Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\MSComctlLib.SBarCtrl.2\\\\CLSID": [
+"@=\"{8E3867A3-8586-11D1-B16A-00C0F0283628}\""
+],
+"Software\\\\Classes\\\\MSComctlLib.Slider": [
+"@=\"Microsoft Slider Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\MSComctlLib.Slider\\\\CLSID": [
+"@=\"{F08DF954-8592-11D1-B16A-00C0F0283628}\""
+],
+"Software\\\\Classes\\\\MSComctlLib.Slider\\\\CurVer": [
+"@=\"MSComctlLib.Slider.2\""
+],
+"Software\\\\Classes\\\\MSComctlLib.Slider.2": [
+"@=\"Microsoft Slider Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\MSComctlLib.Slider.2\\\\CLSID": [
+"@=\"{F08DF954-8592-11D1-B16A-00C0F0283628}\""
+],
+"Software\\\\Classes\\\\MSComctlLib.TabStrip": [
+"@=\"Microsoft TabStrip Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\MSComctlLib.TabStrip\\\\CLSID": [
+"@=\"{1EFB6596-857C-11D1-B16A-00C0F0283628}\""
+],
+"Software\\\\Classes\\\\MSComctlLib.TabStrip\\\\CurVer": [
+"@=\"MSComctlLib.TabStrip.2\""
+],
+"Software\\\\Classes\\\\MSComctlLib.TabStrip.2": [
+"@=\"Microsoft TabStrip Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\MSComctlLib.TabStrip.2\\\\CLSID": [
+"@=\"{1EFB6596-857C-11D1-B16A-00C0F0283628}\""
+],
+"Software\\\\Classes\\\\MSComctlLib.Toolbar": [
+"@=\"Microsoft Toolbar Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\MSComctlLib.Toolbar\\\\CLSID": [
+"@=\"{66833FE6-8583-11D1-B16A-00C0F0283628}\""
+],
+"Software\\\\Classes\\\\MSComctlLib.Toolbar\\\\CurVer": [
+"@=\"MSComctlLib.Toolbar.2\""
+],
+"Software\\\\Classes\\\\MSComctlLib.Toolbar.2": [
+"@=\"Microsoft Toolbar Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\MSComctlLib.Toolbar.2\\\\CLSID": [
+"@=\"{66833FE6-8583-11D1-B16A-00C0F0283628}\""
+],
+"Software\\\\Classes\\\\MSComctlLib.TreeCtrl": [
+"@=\"Microsoft TreeView Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\MSComctlLib.TreeCtrl\\\\CLSID": [
+"@=\"{C74190B6-8589-11D1-B16A-00C0F0283628}\""
+],
+"Software\\\\Classes\\\\MSComctlLib.TreeCtrl\\\\CurVer": [
+"@=\"MSComctlLib.TreeCtrl.2\""
+],
+"Software\\\\Classes\\\\MSComctlLib.TreeCtrl.2": [
+"@=\"Microsoft TreeView Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\MSComctlLib.TreeCtrl.2\\\\CLSID": [
+"@=\"{C74190B6-8589-11D1-B16A-00C0F0283628}\""
+],
+"Software\\\\Classes\\\\RICHTEXT.RichtextCtrl": [
+"@=\"Microsoft Rich Textbox Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\RICHTEXT.RichtextCtrl\\\\CLSID": [
+"@=\"{3B7C8860-D78F-101B-B9B5-04021C009402}\""
+],
+"Software\\\\Classes\\\\RICHTEXT.RichtextCtrl\\\\CurVer": [
+"@=\"RICHTEXT.RichtextCtrl.1\""
+],
+"Software\\\\Classes\\\\RICHTEXT.RichtextCtrl.1": [
+"@=\"Microsoft Rich Textbox Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\RICHTEXT.RichtextCtrl.1\\\\CLSID": [
+"@=\"{3B7C8860-D78F-101B-B9B5-04021C009402}\""
+],
+"Software\\\\Classes\\\\Typelib\\\\{3B7C8863-D78F-101B-B9B5-04021C009402}\\\\1.2": [
+"@=\"Microsoft Rich Textbox Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\Typelib\\\\{3B7C8863-D78F-101B-B9B5-04021C009402}\\\\1.2\\\\0\\\\win32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\RICHTX32.OCX\""
+],
+"Software\\\\Classes\\\\Typelib\\\\{3B7C8863-D78F-101B-B9B5-04021C009402}\\\\1.2\\\\FLAGS": [
+"@=\"10\""
+],
+"Software\\\\Classes\\\\Typelib\\\\{3B7C8863-D78F-101B-B9B5-04021C009402}\\\\1.2\\\\HELPDIR": [
+"@=\"\""
+],
+"Software\\\\Classes\\\\Typelib\\\\{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\\\\2.1": [
+"@=\"Microsoft Windows Common Controls 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\Typelib\\\\{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\\\\2.1\\\\0\\\\win32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\""
+],
+"Software\\\\Classes\\\\Typelib\\\\{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\\\\2.1\\\\FLAGS": [
+"@=\"10\""
+],
+"Software\\\\Classes\\\\Typelib\\\\{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\\\\2.1\\\\HELPDIR": [
+"@=\"\""
+],
+"Software\\\\Classes\\\\Typelib\\\\{E1211242-8E94-11D1-8808-00C04FC2C603}\\\\1.0": [
+"@=\"DirectX 8 for Visual Basic Type Library\""
+],
+"Software\\\\Classes\\\\Typelib\\\\{E1211242-8E94-11D1-8808-00C04FC2C603}\\\\1.0\\\\0\\\\win32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\dx8vb.dll\""
+],
+"Software\\\\Classes\\\\Typelib\\\\{E1211242-8E94-11D1-8808-00C04FC2C603}\\\\1.0\\\\FLAGS": [
+"@=\"8\""
+],
+"Software\\\\Classes\\\\Typelib\\\\{E1211242-8E94-11D1-8808-00C04FC2C603}\\\\1.0\\\\HELPDIR": [
+"@=\"C:\\\\windows\\\\syswow64\\\\\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{0B314611-2C19-4AB4-8513-A6EEA569D3C4}": [
+"@=\"Microsoft Slider Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{0B314611-2C19-4AB4-8513-A6EEA569D3C4}\\\\Control": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{0B314611-2C19-4AB4-8513-A6EEA569D3C4}\\\\Implemented Categories\\\\{0DE86A52-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{0B314611-2C19-4AB4-8513-A6EEA569D3C4}\\\\Implemented Categories\\\\{0DE86A53-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{0B314611-2C19-4AB4-8513-A6EEA569D3C4}\\\\Implemented Categories\\\\{0DE86A57-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{0B314611-2C19-4AB4-8513-A6EEA569D3C4}\\\\Implemented Categories\\\\{40FC6ED5-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{0B314611-2C19-4AB4-8513-A6EEA569D3C4}\\\\Implemented Categories\\\\{7DD95801-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{0B314611-2C19-4AB4-8513-A6EEA569D3C4}\\\\Implemented Categories\\\\{7DD95802-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{0B314611-2C19-4AB4-8513-A6EEA569D3C4}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\"",
+"\"ThreadingModel\"=\"Apartment\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{0B314611-2C19-4AB4-8513-A6EEA569D3C4}\\\\MiscStatus": [
+"@=\"0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{0B314611-2C19-4AB4-8513-A6EEA569D3C4}\\\\MiscStatus\\\\1": [
+"@=\"131473\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{0B314611-2C19-4AB4-8513-A6EEA569D3C4}\\\\ProgID": [
+"@=\"MSComctlLib.Slider.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{0B314611-2C19-4AB4-8513-A6EEA569D3C4}\\\\ToolboxBitmap32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX, 16\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{0B314611-2C19-4AB4-8513-A6EEA569D3C4}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{0B314611-2C19-4AB4-8513-A6EEA569D3C4}\\\\Version": [
+"@=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{0B314611-2C19-4AB4-8513-A6EEA569D3C4}\\\\VersionIndependentProgID": [
+"@=\"MSComctlLib.Slider\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{1EFB6596-857C-11D1-B16A-00C0F0283628}": [
+"@=\"Microsoft TabStrip Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{1EFB6596-857C-11D1-B16A-00C0F0283628}\\\\Control": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{1EFB6596-857C-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{0DE86A52-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{1EFB6596-857C-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{0DE86A53-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{1EFB6596-857C-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{0DE86A57-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{1EFB6596-857C-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{40FC6ED4-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{1EFB6596-857C-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{40FC6ED5-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{1EFB6596-857C-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{7DD95801-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{1EFB6596-857C-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{7DD95802-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{1EFB6596-857C-11D1-B16A-00C0F0283628}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\"",
+"\"ThreadingModel\"=\"Apartment\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{1EFB6596-857C-11D1-B16A-00C0F0283628}\\\\MiscStatus": [
+"@=\"0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{1EFB6596-857C-11D1-B16A-00C0F0283628}\\\\MiscStatus\\\\1": [
+"@=\"131473\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{1EFB6596-857C-11D1-B16A-00C0F0283628}\\\\ProgID": [
+"@=\"MSComctlLib.TabStrip.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{1EFB6596-857C-11D1-B16A-00C0F0283628}\\\\ToolboxBitmap32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX, 10\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{1EFB6596-857C-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{1EFB6596-857C-11D1-B16A-00C0F0283628}\\\\Version": [
+"@=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{1EFB6596-857C-11D1-B16A-00C0F0283628}\\\\VersionIndependentProgID": [
+"@=\"MSComctlLib.TabStrip\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{24B224E0-9545-4A2F-ABD5-86AA8A849385}": [
+"@=\"Microsoft TabStrip Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{24B224E0-9545-4A2F-ABD5-86AA8A849385}\\\\Control": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{24B224E0-9545-4A2F-ABD5-86AA8A849385}\\\\Implemented Categories\\\\{0DE86A52-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{24B224E0-9545-4A2F-ABD5-86AA8A849385}\\\\Implemented Categories\\\\{0DE86A53-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{24B224E0-9545-4A2F-ABD5-86AA8A849385}\\\\Implemented Categories\\\\{0DE86A57-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{24B224E0-9545-4A2F-ABD5-86AA8A849385}\\\\Implemented Categories\\\\{40FC6ED5-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{24B224E0-9545-4A2F-ABD5-86AA8A849385}\\\\Implemented Categories\\\\{7DD95801-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{24B224E0-9545-4A2F-ABD5-86AA8A849385}\\\\Implemented Categories\\\\{7DD95802-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{24B224E0-9545-4A2F-ABD5-86AA8A849385}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\"",
+"\"ThreadingModel\"=\"Apartment\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{24B224E0-9545-4A2F-ABD5-86AA8A849385}\\\\MiscStatus": [
+"@=\"0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{24B224E0-9545-4A2F-ABD5-86AA8A849385}\\\\MiscStatus\\\\1": [
+"@=\"131473\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{24B224E0-9545-4A2F-ABD5-86AA8A849385}\\\\ProgID": [
+"@=\"MSComctlLib.TabStrip.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{24B224E0-9545-4A2F-ABD5-86AA8A849385}\\\\ToolboxBitmap32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX, 10\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{24B224E0-9545-4A2F-ABD5-86AA8A849385}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{24B224E0-9545-4A2F-ABD5-86AA8A849385}\\\\Version": [
+"@=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{24B224E0-9545-4A2F-ABD5-86AA8A849385}\\\\VersionIndependentProgID": [
+"@=\"MSComctlLib.TabStrip\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{2C247F23-8591-11D1-B16A-00C0F0283628}": [
+"@=\"Microsoft ImageList Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{2C247F23-8591-11D1-B16A-00C0F0283628}\\\\Control": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{2C247F23-8591-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{0DE86A52-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{2C247F23-8591-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{0DE86A53-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{2C247F23-8591-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{0DE86A57-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{2C247F23-8591-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{40FC6ED4-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{2C247F23-8591-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{40FC6ED5-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{2C247F23-8591-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{7DD95801-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{2C247F23-8591-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{7DD95802-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{2C247F23-8591-11D1-B16A-00C0F0283628}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\"",
+"\"ThreadingModel\"=\"Apartment\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{2C247F23-8591-11D1-B16A-00C0F0283628}\\\\MiscStatus": [
+"@=\"0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{2C247F23-8591-11D1-B16A-00C0F0283628}\\\\MiscStatus\\\\1": [
+"@=\"165265\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{2C247F23-8591-11D1-B16A-00C0F0283628}\\\\ProgID": [
+"@=\"MSComctlLib.ImageListCtrl.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{2C247F23-8591-11D1-B16A-00C0F0283628}\\\\ToolboxBitmap32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX, 3\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{2C247F23-8591-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{2C247F23-8591-11D1-B16A-00C0F0283628}\\\\Version": [
+"@=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{2C247F23-8591-11D1-B16A-00C0F0283628}\\\\VersionIndependentProgID": [
+"@=\"MSComctlLib.ImageListCtrl\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{35053A22-8589-11D1-B16A-00C0F0283628}": [
+"@=\"Microsoft ProgressBar Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{35053A22-8589-11D1-B16A-00C0F0283628}\\\\Control": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{35053A22-8589-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{0DE86A52-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{35053A22-8589-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{0DE86A53-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{35053A22-8589-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{0DE86A57-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{35053A22-8589-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{40FC6ED4-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{35053A22-8589-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{40FC6ED5-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{35053A22-8589-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{7DD95801-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{35053A22-8589-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{7DD95802-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{35053A22-8589-11D1-B16A-00C0F0283628}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\"",
+"\"ThreadingModel\"=\"Apartment\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{35053A22-8589-11D1-B16A-00C0F0283628}\\\\MiscStatus": [
+"@=\"0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{35053A22-8589-11D1-B16A-00C0F0283628}\\\\MiscStatus\\\\1": [
+"@=\"172433\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{35053A22-8589-11D1-B16A-00C0F0283628}\\\\ProgID": [
+"@=\"MSComctlLib.ProgCtrl.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{35053A22-8589-11D1-B16A-00C0F0283628}\\\\ToolboxBitmap32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX, 17\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{35053A22-8589-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{35053A22-8589-11D1-B16A-00C0F0283628}\\\\Version": [
+"@=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{35053A22-8589-11D1-B16A-00C0F0283628}\\\\VersionIndependentProgID": [
+"@=\"MSComctlLib.ProgCtrl\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{3B7C8860-D78F-101B-B9B5-04021C009402}": [
+"@=\"Microsoft Rich Textbox Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{3B7C8860-D78F-101B-B9B5-04021C009402}\\\\Control": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{3B7C8860-D78F-101B-B9B5-04021C009402}\\\\Implemented Categories\\\\{0DE86A52-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{3B7C8860-D78F-101B-B9B5-04021C009402}\\\\Implemented Categories\\\\{0DE86A53-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{3B7C8860-D78F-101B-B9B5-04021C009402}\\\\Implemented Categories\\\\{0DE86A57-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{3B7C8860-D78F-101B-B9B5-04021C009402}\\\\Implemented Categories\\\\{40FC6ED4-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{3B7C8860-D78F-101B-B9B5-04021C009402}\\\\Implemented Categories\\\\{40FC6ED5-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{3B7C8860-D78F-101B-B9B5-04021C009402}\\\\Implemented Categories\\\\{7DD95802-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{3B7C8860-D78F-101B-B9B5-04021C009402}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\RICHTX32.OCX\"",
+"\"ThreadingModel\"=\"Apartment\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{3B7C8860-D78F-101B-B9B5-04021C009402}\\\\MiscStatus": [
+"@=\"0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{3B7C8860-D78F-101B-B9B5-04021C009402}\\\\MiscStatus\\\\1": [
+"@=\"131473\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{3B7C8860-D78F-101B-B9B5-04021C009402}\\\\ProgID": [
+"@=\"RICHTEXT.RichtextCtrl.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{3B7C8860-D78F-101B-B9B5-04021C009402}\\\\ToolboxBitmap32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\RICHTX32.OCX, 1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{3B7C8860-D78F-101B-B9B5-04021C009402}\\\\TypeLib": [
+"@=\"{3B7C8863-D78F-101B-B9B5-04021C009402}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{3B7C8860-D78F-101B-B9B5-04021C009402}\\\\Version": [
+"@=\"1.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{3B7C8860-D78F-101B-B9B5-04021C009402}\\\\VersionIndependentProgID": [
+"@=\"RICHTEXT.RichtextCtrl\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{556C2772-F1AD-4DE1-8456-BD6E8F66113B}": [
+"@=\"Microsoft ImageList Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{556C2772-F1AD-4DE1-8456-BD6E8F66113B}\\\\Control": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{556C2772-F1AD-4DE1-8456-BD6E8F66113B}\\\\Implemented Categories\\\\{0DE86A52-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{556C2772-F1AD-4DE1-8456-BD6E8F66113B}\\\\Implemented Categories\\\\{0DE86A53-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{556C2772-F1AD-4DE1-8456-BD6E8F66113B}\\\\Implemented Categories\\\\{0DE86A57-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{556C2772-F1AD-4DE1-8456-BD6E8F66113B}\\\\Implemented Categories\\\\{40FC6ED5-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{556C2772-F1AD-4DE1-8456-BD6E8F66113B}\\\\Implemented Categories\\\\{7DD95801-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{556C2772-F1AD-4DE1-8456-BD6E8F66113B}\\\\Implemented Categories\\\\{7DD95802-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{556C2772-F1AD-4DE1-8456-BD6E8F66113B}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\"",
+"\"ThreadingModel\"=\"Apartment\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{556C2772-F1AD-4DE1-8456-BD6E8F66113B}\\\\MiscStatus": [
+"@=\"0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{556C2772-F1AD-4DE1-8456-BD6E8F66113B}\\\\MiscStatus\\\\1": [
+"@=\"165265\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{556C2772-F1AD-4DE1-8456-BD6E8F66113B}\\\\ProgID": [
+"@=\"MSComctlLib.ImageListCtrl.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{556C2772-F1AD-4DE1-8456-BD6E8F66113B}\\\\ToolboxBitmap32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX, 3\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{556C2772-F1AD-4DE1-8456-BD6E8F66113B}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{556C2772-F1AD-4DE1-8456-BD6E8F66113B}\\\\Version": [
+"@=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{556C2772-F1AD-4DE1-8456-BD6E8F66113B}\\\\VersionIndependentProgID": [
+"@=\"MSComctlLib.ImageListCtrl\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{58356C5D-0BFD-48ED-93C5-F4520B6233DE}": [
+"@=\"Biblioteca auxiliar D3D de DirectX8\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{58356C5D-0BFD-48ED-93C5-F4520B6233DE}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\dx8vb.dll\"",
+"\"ThreadingModel\"=\"both\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{585AA280-ED8B-46B2-93AE-132ECFA1DAFC}": [
+"@=\"Microsoft StatusBar Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{585AA280-ED8B-46B2-93AE-132ECFA1DAFC}\\\\Control": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{585AA280-ED8B-46B2-93AE-132ECFA1DAFC}\\\\Implemented Categories\\\\{0DE86A52-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{585AA280-ED8B-46B2-93AE-132ECFA1DAFC}\\\\Implemented Categories\\\\{0DE86A53-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{585AA280-ED8B-46B2-93AE-132ECFA1DAFC}\\\\Implemented Categories\\\\{0DE86A57-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{585AA280-ED8B-46B2-93AE-132ECFA1DAFC}\\\\Implemented Categories\\\\{40FC6ED5-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{585AA280-ED8B-46B2-93AE-132ECFA1DAFC}\\\\Implemented Categories\\\\{7DD95801-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{585AA280-ED8B-46B2-93AE-132ECFA1DAFC}\\\\Implemented Categories\\\\{7DD95802-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{585AA280-ED8B-46B2-93AE-132ECFA1DAFC}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\"",
+"\"ThreadingModel\"=\"Apartment\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{585AA280-ED8B-46B2-93AE-132ECFA1DAFC}\\\\MiscStatus": [
+"@=\"0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{585AA280-ED8B-46B2-93AE-132ECFA1DAFC}\\\\MiscStatus\\\\1": [
+"@=\"172433\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{585AA280-ED8B-46B2-93AE-132ECFA1DAFC}\\\\ProgID": [
+"@=\"MSComctlLib.SBarCtrl.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{585AA280-ED8B-46B2-93AE-132ECFA1DAFC}\\\\ToolboxBitmap32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX, 1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{585AA280-ED8B-46B2-93AE-132ECFA1DAFC}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{585AA280-ED8B-46B2-93AE-132ECFA1DAFC}\\\\Version": [
+"@=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{585AA280-ED8B-46B2-93AE-132ECFA1DAFC}\\\\VersionIndependentProgID": [
+"@=\"MSComctlLib.SBarCtrl\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{627C8B79-918A-4C5C-9E19-20F66BF30B86}": [
+"@=\"Microsoft StatusBar Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{627C8B79-918A-4C5C-9E19-20F66BF30B86}\\\\Control": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{627C8B79-918A-4C5C-9E19-20F66BF30B86}\\\\Implemented Categories\\\\{0DE86A52-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{627C8B79-918A-4C5C-9E19-20F66BF30B86}\\\\Implemented Categories\\\\{0DE86A53-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{627C8B79-918A-4C5C-9E19-20F66BF30B86}\\\\Implemented Categories\\\\{0DE86A57-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{627C8B79-918A-4C5C-9E19-20F66BF30B86}\\\\Implemented Categories\\\\{40FC6ED5-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{627C8B79-918A-4C5C-9E19-20F66BF30B86}\\\\Implemented Categories\\\\{7DD95801-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{627C8B79-918A-4C5C-9E19-20F66BF30B86}\\\\Implemented Categories\\\\{7DD95802-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{627C8B79-918A-4C5C-9E19-20F66BF30B86}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\"",
+"\"ThreadingModel\"=\"Apartment\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{627C8B79-918A-4C5C-9E19-20F66BF30B86}\\\\MiscStatus": [
+"@=\"0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{627C8B79-918A-4C5C-9E19-20F66BF30B86}\\\\MiscStatus\\\\1": [
+"@=\"172433\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{627C8B79-918A-4C5C-9E19-20F66BF30B86}\\\\ProgID": [
+"@=\"MSComctlLib.SBarCtrl.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{627C8B79-918A-4C5C-9E19-20F66BF30B86}\\\\ToolboxBitmap32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX, 1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{627C8B79-918A-4C5C-9E19-20F66BF30B86}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{627C8B79-918A-4C5C-9E19-20F66BF30B86}\\\\Version": [
+"@=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{627C8B79-918A-4C5C-9E19-20F66BF30B86}\\\\VersionIndependentProgID": [
+"@=\"MSComctlLib.SBarCtrl\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{66833FE6-8583-11D1-B16A-00C0F0283628}": [
+"@=\"Microsoft Toolbar Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{66833FE6-8583-11D1-B16A-00C0F0283628}\\\\Control": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{66833FE6-8583-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{0DE86A52-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{66833FE6-8583-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{0DE86A53-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{66833FE6-8583-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{0DE86A57-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{66833FE6-8583-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{40FC6ED4-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{66833FE6-8583-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{40FC6ED5-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{66833FE6-8583-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{7DD95802-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{66833FE6-8583-11D1-B16A-00C0F0283628}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\"",
+"\"ThreadingModel\"=\"Apartment\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{66833FE6-8583-11D1-B16A-00C0F0283628}\\\\MiscStatus": [
+"@=\"0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{66833FE6-8583-11D1-B16A-00C0F0283628}\\\\MiscStatus\\\\1": [
+"@=\"237969\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{66833FE6-8583-11D1-B16A-00C0F0283628}\\\\ProgID": [
+"@=\"MSComctlLib.Toolbar.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{66833FE6-8583-11D1-B16A-00C0F0283628}\\\\ToolboxBitmap32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX, 12\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{66833FE6-8583-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{66833FE6-8583-11D1-B16A-00C0F0283628}\\\\Version": [
+"@=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{66833FE6-8583-11D1-B16A-00C0F0283628}\\\\VersionIndependentProgID": [
+"@=\"MSComctlLib.Toolbar\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{78E5A540-1850-11CF-9D53-00AA003C9CB6}": [
+"@=\"RichText General Property Page Object\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{78E5A540-1850-11CF-9D53-00AA003C9CB6}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\RICHTX32.OCX\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{7DC6F291-BF55-4E50-B619-EF672D9DCC58}": [
+"@=\"Microsoft Toolbar Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{7DC6F291-BF55-4E50-B619-EF672D9DCC58}\\\\Control": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{7DC6F291-BF55-4E50-B619-EF672D9DCC58}\\\\Implemented Categories\\\\{0DE86A52-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{7DC6F291-BF55-4E50-B619-EF672D9DCC58}\\\\Implemented Categories\\\\{0DE86A53-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{7DC6F291-BF55-4E50-B619-EF672D9DCC58}\\\\Implemented Categories\\\\{0DE86A57-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{7DC6F291-BF55-4E50-B619-EF672D9DCC58}\\\\Implemented Categories\\\\{40FC6ED5-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{7DC6F291-BF55-4E50-B619-EF672D9DCC58}\\\\Implemented Categories\\\\{7DD95801-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{7DC6F291-BF55-4E50-B619-EF672D9DCC58}\\\\Implemented Categories\\\\{7DD95802-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{7DC6F291-BF55-4E50-B619-EF672D9DCC58}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\"",
+"\"ThreadingModel\"=\"Apartment\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{7DC6F291-BF55-4E50-B619-EF672D9DCC58}\\\\MiscStatus": [
+"@=\"0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{7DC6F291-BF55-4E50-B619-EF672D9DCC58}\\\\MiscStatus\\\\1": [
+"@=\"237969\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{7DC6F291-BF55-4E50-B619-EF672D9DCC58}\\\\ProgID": [
+"@=\"MSComctlLib.Toolbar.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{7DC6F291-BF55-4E50-B619-EF672D9DCC58}\\\\ToolboxBitmap32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX, 12\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{7DC6F291-BF55-4E50-B619-EF672D9DCC58}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{7DC6F291-BF55-4E50-B619-EF672D9DCC58}\\\\Version": [
+"@=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{7DC6F291-BF55-4E50-B619-EF672D9DCC58}\\\\VersionIndependentProgID": [
+"@=\"MSComctlLib.Toolbar\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{87DACC48-F1C5-4AF3-84BA-A2A72C2AB959}": [
+"@=\"Microsoft ImageComboBox Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{87DACC48-F1C5-4AF3-84BA-A2A72C2AB959}\\\\Control": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{87DACC48-F1C5-4AF3-84BA-A2A72C2AB959}\\\\Implemented Categories\\\\{0DE86A52-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{87DACC48-F1C5-4AF3-84BA-A2A72C2AB959}\\\\Implemented Categories\\\\{0DE86A53-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{87DACC48-F1C5-4AF3-84BA-A2A72C2AB959}\\\\Implemented Categories\\\\{0DE86A57-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{87DACC48-F1C5-4AF3-84BA-A2A72C2AB959}\\\\Implemented Categories\\\\{40FC6ED5-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{87DACC48-F1C5-4AF3-84BA-A2A72C2AB959}\\\\Implemented Categories\\\\{7DD95801-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{87DACC48-F1C5-4AF3-84BA-A2A72C2AB959}\\\\Implemented Categories\\\\{7DD95802-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{87DACC48-F1C5-4AF3-84BA-A2A72C2AB959}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\"",
+"\"ThreadingModel\"=\"Apartment\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{87DACC48-F1C5-4AF3-84BA-A2A72C2AB959}\\\\MiscStatus": [
+"@=\"0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{87DACC48-F1C5-4AF3-84BA-A2A72C2AB959}\\\\MiscStatus\\\\1": [
+"@=\"131473\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{87DACC48-F1C5-4AF3-84BA-A2A72C2AB959}\\\\ProgID": [
+"@=\"MSComctlLib.ImageComboCtl.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{87DACC48-F1C5-4AF3-84BA-A2A72C2AB959}\\\\ToolboxBitmap32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX, 1916\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{87DACC48-F1C5-4AF3-84BA-A2A72C2AB959}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{87DACC48-F1C5-4AF3-84BA-A2A72C2AB959}\\\\Version": [
+"@=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{87DACC48-F1C5-4AF3-84BA-A2A72C2AB959}\\\\VersionIndependentProgID": [
+"@=\"MSComctlLib.ImageComboCtl\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8B2ADD10-33B7-4506-9569-0A1E1DBBEBAE}": [
+"@=\"Microsoft Toolbar Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8B2ADD10-33B7-4506-9569-0A1E1DBBEBAE}\\\\Control": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8B2ADD10-33B7-4506-9569-0A1E1DBBEBAE}\\\\Implemented Categories\\\\{0DE86A52-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8B2ADD10-33B7-4506-9569-0A1E1DBBEBAE}\\\\Implemented Categories\\\\{0DE86A53-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8B2ADD10-33B7-4506-9569-0A1E1DBBEBAE}\\\\Implemented Categories\\\\{0DE86A57-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8B2ADD10-33B7-4506-9569-0A1E1DBBEBAE}\\\\Implemented Categories\\\\{40FC6ED5-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8B2ADD10-33B7-4506-9569-0A1E1DBBEBAE}\\\\Implemented Categories\\\\{7DD95801-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8B2ADD10-33B7-4506-9569-0A1E1DBBEBAE}\\\\Implemented Categories\\\\{7DD95802-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8B2ADD10-33B7-4506-9569-0A1E1DBBEBAE}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\"",
+"\"ThreadingModel\"=\"Apartment\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8B2ADD10-33B7-4506-9569-0A1E1DBBEBAE}\\\\MiscStatus": [
+"@=\"0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8B2ADD10-33B7-4506-9569-0A1E1DBBEBAE}\\\\MiscStatus\\\\1": [
+"@=\"237969\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8B2ADD10-33B7-4506-9569-0A1E1DBBEBAE}\\\\ProgID": [
+"@=\"MSComctlLib.Toolbar.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8B2ADD10-33B7-4506-9569-0A1E1DBBEBAE}\\\\ToolboxBitmap32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX, 12\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8B2ADD10-33B7-4506-9569-0A1E1DBBEBAE}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8B2ADD10-33B7-4506-9569-0A1E1DBBEBAE}\\\\Version": [
+"@=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8B2ADD10-33B7-4506-9569-0A1E1DBBEBAE}\\\\VersionIndependentProgID": [
+"@=\"MSComctlLib.Toolbar\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8E3867A3-8586-11D1-B16A-00C0F0283628}": [
+"@=\"Microsoft StatusBar Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8E3867A3-8586-11D1-B16A-00C0F0283628}\\\\Control": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8E3867A3-8586-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{0DE86A52-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8E3867A3-8586-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{0DE86A53-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8E3867A3-8586-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{0DE86A57-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8E3867A3-8586-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{40FC6ED4-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8E3867A3-8586-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{40FC6ED5-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8E3867A3-8586-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{7DD95801-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8E3867A3-8586-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{7DD95802-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8E3867A3-8586-11D1-B16A-00C0F0283628}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\"",
+"\"ThreadingModel\"=\"Apartment\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8E3867A3-8586-11D1-B16A-00C0F0283628}\\\\MiscStatus": [
+"@=\"0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8E3867A3-8586-11D1-B16A-00C0F0283628}\\\\MiscStatus\\\\1": [
+"@=\"172433\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8E3867A3-8586-11D1-B16A-00C0F0283628}\\\\ProgID": [
+"@=\"MSComctlLib.SBarCtrl.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8E3867A3-8586-11D1-B16A-00C0F0283628}\\\\ToolboxBitmap32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX, 1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8E3867A3-8586-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8E3867A3-8586-11D1-B16A-00C0F0283628}\\\\Version": [
+"@=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{8E3867A3-8586-11D1-B16A-00C0F0283628}\\\\VersionIndependentProgID": [
+"@=\"MSComctlLib.SBarCtrl\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9181DC5F-E07D-418A-ACA6-8EEA1ECB8E9E}": [
+"@=\"Microsoft TreeView Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9181DC5F-E07D-418A-ACA6-8EEA1ECB8E9E}\\\\Control": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9181DC5F-E07D-418A-ACA6-8EEA1ECB8E9E}\\\\Implemented Categories\\\\{0DE86A52-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9181DC5F-E07D-418A-ACA6-8EEA1ECB8E9E}\\\\Implemented Categories\\\\{0DE86A53-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9181DC5F-E07D-418A-ACA6-8EEA1ECB8E9E}\\\\Implemented Categories\\\\{0DE86A57-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9181DC5F-E07D-418A-ACA6-8EEA1ECB8E9E}\\\\Implemented Categories\\\\{40FC6ED5-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9181DC5F-E07D-418A-ACA6-8EEA1ECB8E9E}\\\\Implemented Categories\\\\{7DD95801-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9181DC5F-E07D-418A-ACA6-8EEA1ECB8E9E}\\\\Implemented Categories\\\\{7DD95802-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9181DC5F-E07D-418A-ACA6-8EEA1ECB8E9E}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\"",
+"\"ThreadingModel\"=\"Apartment\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9181DC5F-E07D-418A-ACA6-8EEA1ECB8E9E}\\\\MiscStatus": [
+"@=\"0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9181DC5F-E07D-418A-ACA6-8EEA1ECB8E9E}\\\\MiscStatus\\\\1": [
+"@=\"131473\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9181DC5F-E07D-418A-ACA6-8EEA1ECB8E9E}\\\\ProgID": [
+"@=\"MSComctlLib.TreeCtrl.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9181DC5F-E07D-418A-ACA6-8EEA1ECB8E9E}\\\\ToolboxBitmap32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX, 2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9181DC5F-E07D-418A-ACA6-8EEA1ECB8E9E}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9181DC5F-E07D-418A-ACA6-8EEA1ECB8E9E}\\\\Version": [
+"@=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9181DC5F-E07D-418A-ACA6-8EEA1ECB8E9E}\\\\VersionIndependentProgID": [
+"@=\"MSComctlLib.TreeCtrl\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{95F0B3BE-E8AC-4995-9DCA-419849E06410}": [
+"@=\"Microsoft TreeView Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{95F0B3BE-E8AC-4995-9DCA-419849E06410}\\\\Control": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{95F0B3BE-E8AC-4995-9DCA-419849E06410}\\\\Implemented Categories\\\\{0DE86A52-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{95F0B3BE-E8AC-4995-9DCA-419849E06410}\\\\Implemented Categories\\\\{0DE86A53-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{95F0B3BE-E8AC-4995-9DCA-419849E06410}\\\\Implemented Categories\\\\{0DE86A57-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{95F0B3BE-E8AC-4995-9DCA-419849E06410}\\\\Implemented Categories\\\\{40FC6ED5-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{95F0B3BE-E8AC-4995-9DCA-419849E06410}\\\\Implemented Categories\\\\{7DD95801-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{95F0B3BE-E8AC-4995-9DCA-419849E06410}\\\\Implemented Categories\\\\{7DD95802-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{95F0B3BE-E8AC-4995-9DCA-419849E06410}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\"",
+"\"ThreadingModel\"=\"Apartment\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{95F0B3BE-E8AC-4995-9DCA-419849E06410}\\\\MiscStatus": [
+"@=\"0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{95F0B3BE-E8AC-4995-9DCA-419849E06410}\\\\MiscStatus\\\\1": [
+"@=\"131473\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{95F0B3BE-E8AC-4995-9DCA-419849E06410}\\\\ProgID": [
+"@=\"MSComctlLib.TreeCtrl.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{95F0B3BE-E8AC-4995-9DCA-419849E06410}\\\\ToolboxBitmap32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX, 2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{95F0B3BE-E8AC-4995-9DCA-419849E06410}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{95F0B3BE-E8AC-4995-9DCA-419849E06410}\\\\Version": [
+"@=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{95F0B3BE-E8AC-4995-9DCA-419849E06410}\\\\VersionIndependentProgID": [
+"@=\"MSComctlLib.TreeCtrl\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{979127D3-7D01-4FDE-AF65-A698091468AF}": [
+"@=\"Microsoft ListView Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{979127D3-7D01-4FDE-AF65-A698091468AF}\\\\Control": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{979127D3-7D01-4FDE-AF65-A698091468AF}\\\\Implemented Categories\\\\{0DE86A52-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{979127D3-7D01-4FDE-AF65-A698091468AF}\\\\Implemented Categories\\\\{0DE86A53-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{979127D3-7D01-4FDE-AF65-A698091468AF}\\\\Implemented Categories\\\\{0DE86A57-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{979127D3-7D01-4FDE-AF65-A698091468AF}\\\\Implemented Categories\\\\{40FC6ED5-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{979127D3-7D01-4FDE-AF65-A698091468AF}\\\\Implemented Categories\\\\{7DD95801-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{979127D3-7D01-4FDE-AF65-A698091468AF}\\\\Implemented Categories\\\\{7DD95802-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{979127D3-7D01-4FDE-AF65-A698091468AF}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\"",
+"\"ThreadingModel\"=\"Apartment\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{979127D3-7D01-4FDE-AF65-A698091468AF}\\\\MiscStatus": [
+"@=\"0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{979127D3-7D01-4FDE-AF65-A698091468AF}\\\\MiscStatus\\\\1": [
+"@=\"131473\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{979127D3-7D01-4FDE-AF65-A698091468AF}\\\\ProgID": [
+"@=\"MSComctlLib.ListViewCtrl.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{979127D3-7D01-4FDE-AF65-A698091468AF}\\\\ToolboxBitmap32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX, 4\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{979127D3-7D01-4FDE-AF65-A698091468AF}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{979127D3-7D01-4FDE-AF65-A698091468AF}\\\\Version": [
+"@=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{979127D3-7D01-4FDE-AF65-A698091468AF}\\\\VersionIndependentProgID": [
+"@=\"MSComctlLib.ListViewCtrl\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{996BF5E0-8044-4650-ADEB-0B013914E99C}": [
+"@=\"Microsoft ListView Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{996BF5E0-8044-4650-ADEB-0B013914E99C}\\\\Control": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{996BF5E0-8044-4650-ADEB-0B013914E99C}\\\\Implemented Categories\\\\{0DE86A52-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{996BF5E0-8044-4650-ADEB-0B013914E99C}\\\\Implemented Categories\\\\{0DE86A53-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{996BF5E0-8044-4650-ADEB-0B013914E99C}\\\\Implemented Categories\\\\{0DE86A57-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{996BF5E0-8044-4650-ADEB-0B013914E99C}\\\\Implemented Categories\\\\{40FC6ED5-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{996BF5E0-8044-4650-ADEB-0B013914E99C}\\\\Implemented Categories\\\\{7DD95801-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{996BF5E0-8044-4650-ADEB-0B013914E99C}\\\\Implemented Categories\\\\{7DD95802-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{996BF5E0-8044-4650-ADEB-0B013914E99C}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\"",
+"\"ThreadingModel\"=\"Apartment\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{996BF5E0-8044-4650-ADEB-0B013914E99C}\\\\MiscStatus": [
+"@=\"0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{996BF5E0-8044-4650-ADEB-0B013914E99C}\\\\MiscStatus\\\\1": [
+"@=\"131473\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{996BF5E0-8044-4650-ADEB-0B013914E99C}\\\\ProgID": [
+"@=\"MSComctlLib.ListViewCtrl.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{996BF5E0-8044-4650-ADEB-0B013914E99C}\\\\ToolboxBitmap32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX, 4\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{996BF5E0-8044-4650-ADEB-0B013914E99C}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{996BF5E0-8044-4650-ADEB-0B013914E99C}\\\\Version": [
+"@=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{996BF5E0-8044-4650-ADEB-0B013914E99C}\\\\VersionIndependentProgID": [
+"@=\"MSComctlLib.ListViewCtrl\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9A948063-66C3-4F63-AB46-582EDAA35047}": [
+"@=\"Microsoft TabStrip Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9A948063-66C3-4F63-AB46-582EDAA35047}\\\\Control": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9A948063-66C3-4F63-AB46-582EDAA35047}\\\\Implemented Categories\\\\{0DE86A52-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9A948063-66C3-4F63-AB46-582EDAA35047}\\\\Implemented Categories\\\\{0DE86A53-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9A948063-66C3-4F63-AB46-582EDAA35047}\\\\Implemented Categories\\\\{0DE86A57-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9A948063-66C3-4F63-AB46-582EDAA35047}\\\\Implemented Categories\\\\{40FC6ED5-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9A948063-66C3-4F63-AB46-582EDAA35047}\\\\Implemented Categories\\\\{7DD95801-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9A948063-66C3-4F63-AB46-582EDAA35047}\\\\Implemented Categories\\\\{7DD95802-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9A948063-66C3-4F63-AB46-582EDAA35047}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\"",
+"\"ThreadingModel\"=\"Apartment\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9A948063-66C3-4F63-AB46-582EDAA35047}\\\\MiscStatus": [
+"@=\"0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9A948063-66C3-4F63-AB46-582EDAA35047}\\\\MiscStatus\\\\1": [
+"@=\"131473\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9A948063-66C3-4F63-AB46-582EDAA35047}\\\\ProgID": [
+"@=\"MSComctlLib.TabStrip.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9A948063-66C3-4F63-AB46-582EDAA35047}\\\\ToolboxBitmap32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX, 10\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9A948063-66C3-4F63-AB46-582EDAA35047}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9A948063-66C3-4F63-AB46-582EDAA35047}\\\\Version": [
+"@=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{9A948063-66C3-4F63-AB46-582EDAA35047}\\\\VersionIndependentProgID": [
+"@=\"MSComctlLib.TabStrip\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{A0E7BF67-8D30-4620-8825-7111714C7CAB}": [
+"@=\"Microsoft ProgressBar Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{A0E7BF67-8D30-4620-8825-7111714C7CAB}\\\\Control": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{A0E7BF67-8D30-4620-8825-7111714C7CAB}\\\\Implemented Categories\\\\{0DE86A52-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{A0E7BF67-8D30-4620-8825-7111714C7CAB}\\\\Implemented Categories\\\\{0DE86A53-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{A0E7BF67-8D30-4620-8825-7111714C7CAB}\\\\Implemented Categories\\\\{0DE86A57-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{A0E7BF67-8D30-4620-8825-7111714C7CAB}\\\\Implemented Categories\\\\{40FC6ED5-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{A0E7BF67-8D30-4620-8825-7111714C7CAB}\\\\Implemented Categories\\\\{7DD95801-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{A0E7BF67-8D30-4620-8825-7111714C7CAB}\\\\Implemented Categories\\\\{7DD95802-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{A0E7BF67-8D30-4620-8825-7111714C7CAB}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\"",
+"\"ThreadingModel\"=\"Apartment\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{A0E7BF67-8D30-4620-8825-7111714C7CAB}\\\\MiscStatus": [
+"@=\"0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{A0E7BF67-8D30-4620-8825-7111714C7CAB}\\\\MiscStatus\\\\1": [
+"@=\"172433\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{A0E7BF67-8D30-4620-8825-7111714C7CAB}\\\\ProgID": [
+"@=\"MSComctlLib.ProgCtrl.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{A0E7BF67-8D30-4620-8825-7111714C7CAB}\\\\ToolboxBitmap32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX, 17\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{A0E7BF67-8D30-4620-8825-7111714C7CAB}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{A0E7BF67-8D30-4620-8825-7111714C7CAB}\\\\Version": [
+"@=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{A0E7BF67-8D30-4620-8825-7111714C7CAB}\\\\VersionIndependentProgID": [
+"@=\"MSComctlLib.ProgCtrl\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{AFC634B0-4B8B-11CF-8989-00AA00688B10}": [
+"@=\"RichText Apppearance Property Page Object\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{AFC634B0-4B8B-11CF-8989-00AA00688B10}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\RICHTX32.OCX\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{B617B991-A767-4F05-99BA-AC6FCABB102E}": [
+"@=\"Microsoft Rich Textbox Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{B617B991-A767-4F05-99BA-AC6FCABB102E}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\RICHTX32.OCX\"",
+"\"ThreadingModel\"=\"Apartment\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{BDD1F04B-858B-11D1-B16A-00C0F0283628}": [
+"@=\"Microsoft ListView Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{BDD1F04B-858B-11D1-B16A-00C0F0283628}\\\\Control": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{BDD1F04B-858B-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{0DE86A52-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{BDD1F04B-858B-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{0DE86A53-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{BDD1F04B-858B-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{0DE86A57-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{BDD1F04B-858B-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{40FC6ED4-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{BDD1F04B-858B-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{40FC6ED5-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{BDD1F04B-858B-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{7DD95801-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{BDD1F04B-858B-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{7DD95802-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{BDD1F04B-858B-11D1-B16A-00C0F0283628}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\"",
+"\"ThreadingModel\"=\"Apartment\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{BDD1F04B-858B-11D1-B16A-00C0F0283628}\\\\MiscStatus": [
+"@=\"0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{BDD1F04B-858B-11D1-B16A-00C0F0283628}\\\\MiscStatus\\\\1": [
+"@=\"131473\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{BDD1F04B-858B-11D1-B16A-00C0F0283628}\\\\ProgID": [
+"@=\"MSComctlLib.ListViewCtrl.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{BDD1F04B-858B-11D1-B16A-00C0F0283628}\\\\ToolboxBitmap32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX, 4\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{BDD1F04B-858B-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{BDD1F04B-858B-11D1-B16A-00C0F0283628}\\\\Version": [
+"@=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{BDD1F04B-858B-11D1-B16A-00C0F0283628}\\\\VersionIndependentProgID": [
+"@=\"MSComctlLib.ListViewCtrl\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE32-8596-11D1-B16A-00C0F0283628}": [
+"@=\"TreeView General Property Page Object\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE32-8596-11D1-B16A-00C0F0283628}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE33-8596-11D1-B16A-00C0F0283628}": [
+"@=\"TabStrip General Property Page Object\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE33-8596-11D1-B16A-00C0F0283628}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE34-8596-11D1-B16A-00C0F0283628}": [
+"@=\"Tab Property Page Object\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE34-8596-11D1-B16A-00C0F0283628}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE35-8596-11D1-B16A-00C0F0283628}": [
+"@=\"ImageList General Property Page Object\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE35-8596-11D1-B16A-00C0F0283628}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE36-8596-11D1-B16A-00C0F0283628}": [
+"@=\"Image Property Page Object\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE36-8596-11D1-B16A-00C0F0283628}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE37-8596-11D1-B16A-00C0F0283628}": [
+"@=\"Toolbar General Property Page Object\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE37-8596-11D1-B16A-00C0F0283628}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE38-8596-11D1-B16A-00C0F0283628}": [
+"@=\"Button Property Page Object\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE38-8596-11D1-B16A-00C0F0283628}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE39-8596-11D1-B16A-00C0F0283628}": [
+"@=\"StatusBar General Property Page Object\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE39-8596-11D1-B16A-00C0F0283628}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE3A-8596-11D1-B16A-00C0F0283628}": [
+"@=\"Panel Property Page Object\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE3A-8596-11D1-B16A-00C0F0283628}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE3B-8596-11D1-B16A-00C0F0283628}": [
+"@=\"Progress Bar General Property Page Object\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE3B-8596-11D1-B16A-00C0F0283628}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE3C-8596-11D1-B16A-00C0F0283628}": [
+"@=\"Slider General Property Page Object\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE3C-8596-11D1-B16A-00C0F0283628}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE3D-8596-11D1-B16A-00C0F0283628}": [
+"@=\"Slider Appearance Property Page Object\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE3D-8596-11D1-B16A-00C0F0283628}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE3E-8596-11D1-B16A-00C0F0283628}": [
+"@=\"ListView General Property Page Object\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE3E-8596-11D1-B16A-00C0F0283628}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE3F-8596-11D1-B16A-00C0F0283628}": [
+"@=\"ListView Sort Property Page Object\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE3F-8596-11D1-B16A-00C0F0283628}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE40-8596-11D1-B16A-00C0F0283628}": [
+"@=\"ListView Images Property Page Object\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE40-8596-11D1-B16A-00C0F0283628}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE41-8596-11D1-B16A-00C0F0283628}": [
+"@=\"ListView Columns Property Page Object\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE41-8596-11D1-B16A-00C0F0283628}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE42-8596-11D1-B16A-00C0F0283628}": [
+"@=\"ImageComboBox General Property Page Object\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C27CCE42-8596-11D1-B16A-00C0F0283628}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C74190B6-8589-11D1-B16A-00C0F0283628}": [
+"@=\"Microsoft TreeView Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C74190B6-8589-11D1-B16A-00C0F0283628}\\\\Control": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C74190B6-8589-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{0DE86A52-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C74190B6-8589-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{0DE86A53-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C74190B6-8589-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{0DE86A57-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C74190B6-8589-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{40FC6ED4-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C74190B6-8589-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{40FC6ED5-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C74190B6-8589-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{7DD95801-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C74190B6-8589-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{7DD95802-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C74190B6-8589-11D1-B16A-00C0F0283628}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\"",
+"\"ThreadingModel\"=\"Apartment\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C74190B6-8589-11D1-B16A-00C0F0283628}\\\\MiscStatus": [
+"@=\"0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C74190B6-8589-11D1-B16A-00C0F0283628}\\\\MiscStatus\\\\1": [
+"@=\"131473\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C74190B6-8589-11D1-B16A-00C0F0283628}\\\\ProgID": [
+"@=\"MSComctlLib.TreeCtrl.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C74190B6-8589-11D1-B16A-00C0F0283628}\\\\ToolboxBitmap32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX, 2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C74190B6-8589-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C74190B6-8589-11D1-B16A-00C0F0283628}\\\\Version": [
+"@=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{C74190B6-8589-11D1-B16A-00C0F0283628}\\\\VersionIndependentProgID": [
+"@=\"MSComctlLib.TreeCtrl\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{CCDB0DF2-FD1A-4856-80BC-32929D8359B7}": [
+"@=\"Microsoft ListView Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{CCDB0DF2-FD1A-4856-80BC-32929D8359B7}\\\\Control": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{CCDB0DF2-FD1A-4856-80BC-32929D8359B7}\\\\Implemented Categories\\\\{0DE86A52-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{CCDB0DF2-FD1A-4856-80BC-32929D8359B7}\\\\Implemented Categories\\\\{0DE86A53-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{CCDB0DF2-FD1A-4856-80BC-32929D8359B7}\\\\Implemented Categories\\\\{0DE86A57-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{CCDB0DF2-FD1A-4856-80BC-32929D8359B7}\\\\Implemented Categories\\\\{40FC6ED5-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{CCDB0DF2-FD1A-4856-80BC-32929D8359B7}\\\\Implemented Categories\\\\{7DD95801-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{CCDB0DF2-FD1A-4856-80BC-32929D8359B7}\\\\Implemented Categories\\\\{7DD95802-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{CCDB0DF2-FD1A-4856-80BC-32929D8359B7}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\"",
+"\"ThreadingModel\"=\"Apartment\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{CCDB0DF2-FD1A-4856-80BC-32929D8359B7}\\\\MiscStatus": [
+"@=\"0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{CCDB0DF2-FD1A-4856-80BC-32929D8359B7}\\\\MiscStatus\\\\1": [
+"@=\"131473\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{CCDB0DF2-FD1A-4856-80BC-32929D8359B7}\\\\ProgID": [
+"@=\"MSComctlLib.ListViewCtrl.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{CCDB0DF2-FD1A-4856-80BC-32929D8359B7}\\\\ToolboxBitmap32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX, 4\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{CCDB0DF2-FD1A-4856-80BC-32929D8359B7}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{CCDB0DF2-FD1A-4856-80BC-32929D8359B7}\\\\Version": [
+"@=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{CCDB0DF2-FD1A-4856-80BC-32929D8359B7}\\\\VersionIndependentProgID": [
+"@=\"MSComctlLib.ListViewCtrl\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{DD9DA666-8594-11D1-B16A-00C0F0283628}": [
+"@=\"Microsoft ImageComboBox Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{DD9DA666-8594-11D1-B16A-00C0F0283628}\\\\Control": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{DD9DA666-8594-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{0DE86A52-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{DD9DA666-8594-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{0DE86A53-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{DD9DA666-8594-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{0DE86A57-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{DD9DA666-8594-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{40FC6ED4-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{DD9DA666-8594-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{40FC6ED5-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{DD9DA666-8594-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{7DD95801-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{DD9DA666-8594-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{7DD95802-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{DD9DA666-8594-11D1-B16A-00C0F0283628}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\"",
+"\"ThreadingModel\"=\"Apartment\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{DD9DA666-8594-11D1-B16A-00C0F0283628}\\\\MiscStatus": [
+"@=\"0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{DD9DA666-8594-11D1-B16A-00C0F0283628}\\\\MiscStatus\\\\1": [
+"@=\"131473\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{DD9DA666-8594-11D1-B16A-00C0F0283628}\\\\ProgID": [
+"@=\"MSComctlLib.ImageComboCtl.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{DD9DA666-8594-11D1-B16A-00C0F0283628}\\\\ToolboxBitmap32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX, 1916\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{DD9DA666-8594-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{DD9DA666-8594-11D1-B16A-00C0F0283628}\\\\Version": [
+"@=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{DD9DA666-8594-11D1-B16A-00C0F0283628}\\\\VersionIndependentProgID": [
+"@=\"MSComctlLib.ImageComboCtl\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{E7FF1300-96A5-11D3-AC85-00C04FC2C602}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\dx8vb.dll\"",
+"\"ThreadingModel\"=\"both\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F08DF954-8592-11D1-B16A-00C0F0283628}": [
+"@=\"Microsoft Slider Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F08DF954-8592-11D1-B16A-00C0F0283628}\\\\Control": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F08DF954-8592-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{0DE86A52-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F08DF954-8592-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{0DE86A53-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F08DF954-8592-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{0DE86A57-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F08DF954-8592-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{40FC6ED4-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F08DF954-8592-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{40FC6ED5-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F08DF954-8592-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{7DD95801-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F08DF954-8592-11D1-B16A-00C0F0283628}\\\\Implemented Categories\\\\{7DD95802-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F08DF954-8592-11D1-B16A-00C0F0283628}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\"",
+"\"ThreadingModel\"=\"Apartment\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F08DF954-8592-11D1-B16A-00C0F0283628}\\\\MiscStatus": [
+"@=\"0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F08DF954-8592-11D1-B16A-00C0F0283628}\\\\MiscStatus\\\\1": [
+"@=\"131473\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F08DF954-8592-11D1-B16A-00C0F0283628}\\\\ProgID": [
+"@=\"MSComctlLib.Slider.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F08DF954-8592-11D1-B16A-00C0F0283628}\\\\ToolboxBitmap32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX, 16\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F08DF954-8592-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F08DF954-8592-11D1-B16A-00C0F0283628}\\\\Version": [
+"@=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F08DF954-8592-11D1-B16A-00C0F0283628}\\\\VersionIndependentProgID": [
+"@=\"MSComctlLib.Slider\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F91CAF91-225B-43A7-BB9E-472F991FC402}": [
+"@=\"Microsoft ImageList Control 6.0 (SP6)\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F91CAF91-225B-43A7-BB9E-472F991FC402}\\\\Control": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F91CAF91-225B-43A7-BB9E-472F991FC402}\\\\Implemented Categories\\\\{0DE86A52-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F91CAF91-225B-43A7-BB9E-472F991FC402}\\\\Implemented Categories\\\\{0DE86A53-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F91CAF91-225B-43A7-BB9E-472F991FC402}\\\\Implemented Categories\\\\{0DE86A57-2BAA-11CF-A229-00AA003D7352}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F91CAF91-225B-43A7-BB9E-472F991FC402}\\\\Implemented Categories\\\\{40FC6ED5-2438-11CF-A3DB-080036F12502}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F91CAF91-225B-43A7-BB9E-472F991FC402}\\\\Implemented Categories\\\\{7DD95801-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F91CAF91-225B-43A7-BB9E-472F991FC402}\\\\Implemented Categories\\\\{7DD95802-9882-11CF-9FA9-00AA006C42C4}": [],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F91CAF91-225B-43A7-BB9E-472F991FC402}\\\\InprocServer32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX\"",
+"\"ThreadingModel\"=\"Apartment\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F91CAF91-225B-43A7-BB9E-472F991FC402}\\\\MiscStatus": [
+"@=\"0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F91CAF91-225B-43A7-BB9E-472F991FC402}\\\\MiscStatus\\\\1": [
+"@=\"165265\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F91CAF91-225B-43A7-BB9E-472F991FC402}\\\\ProgID": [
+"@=\"MSComctlLib.ImageListCtrl.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F91CAF91-225B-43A7-BB9E-472F991FC402}\\\\ToolboxBitmap32": [
+"@=\"C:\\\\windows\\\\syswow64\\\\MSCOMCTL.OCX, 3\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F91CAF91-225B-43A7-BB9E-472F991FC402}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F91CAF91-225B-43A7-BB9E-472F991FC402}\\\\Version": [
+"@=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\CLSID\\\\{F91CAF91-225B-43A7-BB9E-472F991FC402}\\\\VersionIndependentProgID": [
+"@=\"MSComctlLib.ImageListCtrl\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{14716737-3005-4758-896F-B48D001929A5}": [
+"@=\"DirectPlay8LobbyClient\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{14716737-3005-4758-896F-B48D001929A5}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{14716737-3005-4758-896F-B48D001929A5}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{14716737-3005-4758-896F-B48D001929A5}\\\\TypeLib": [
+"@=\"{E1211242-8E94-11D1-8808-00C04FC2C603}\"",
+"\"Version\"=\"1.0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{1EFB6594-857C-11D1-B16A-00C0F0283628}": [
+"@=\"ITabStrip\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{1EFB6594-857C-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{1EFB6594-857C-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{1EFB6594-857C-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{1EFB6595-857C-11D1-B16A-00C0F0283628}": [
+"@=\"ITabStripEvents\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{1EFB6595-857C-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{1EFB6595-857C-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{1EFB6595-857C-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{1EFB6597-857C-11D1-B16A-00C0F0283628}": [
+"@=\"ITabs\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{1EFB6597-857C-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{1EFB6597-857C-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{1EFB6597-857C-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{1EFB6599-857C-11D1-B16A-00C0F0283628}": [
+"@=\"ITab\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{1EFB6599-857C-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{1EFB6599-857C-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{1EFB6599-857C-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{2334D2B1-713E-11CF-8AE5-00AA00C00905}": [
+"@=\"IVBDataObject\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{2334D2B1-713E-11CF-8AE5-00AA00C00905}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{2334D2B1-713E-11CF-8AE5-00AA00C00905}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{2334D2B1-713E-11CF-8AE5-00AA00C00905}\\\\TypeLib": [
+"@=\"{3B7C8863-D78F-101B-B9B5-04021C009402}\"",
+"\"Version\"=\"1.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{2334D2B3-713E-11CF-8AE5-00AA00C00905}": [
+"@=\"IVBDataObjectFiles\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{2334D2B3-713E-11CF-8AE5-00AA00C00905}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{2334D2B3-713E-11CF-8AE5-00AA00C00905}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{2334D2B3-713E-11CF-8AE5-00AA00C00905}\\\\TypeLib": [
+"@=\"{3B7C8863-D78F-101B-B9B5-04021C009402}\"",
+"\"Version\"=\"1.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{26AE5141-8010-46EA-861C-F9FC0F8B61D9}": [
+"@=\"DirectPlayVoiceEvent8\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{26AE5141-8010-46EA-861C-F9FC0F8B61D9}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{26AE5141-8010-46EA-861C-F9FC0F8B61D9}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{26AE5141-8010-46EA-861C-F9FC0F8B61D9}\\\\TypeLib": [
+"@=\"{E1211242-8E94-11D1-8808-00C04FC2C603}\"",
+"\"Version\"=\"1.0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{2C247F21-8591-11D1-B16A-00C0F0283628}": [
+"@=\"IImageList\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{2C247F21-8591-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{2C247F21-8591-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{2C247F21-8591-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{2C247F22-8591-11D1-B16A-00C0F0283628}": [
+"@=\"ImageListEvents\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{2C247F22-8591-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{2C247F22-8591-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{2C247F22-8591-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{2C247F24-8591-11D1-B16A-00C0F0283628}": [
+"@=\"IImages\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{2C247F24-8591-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{2C247F24-8591-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{2C247F24-8591-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{2C247F26-8591-11D1-B16A-00C0F0283628}": [
+"@=\"IImage\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{2C247F26-8591-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{2C247F26-8591-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{2C247F26-8591-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{35053A20-8589-11D1-B16A-00C0F0283628}": [
+"@=\"IProgressBar\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{35053A20-8589-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{35053A20-8589-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{35053A20-8589-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{35053A21-8589-11D1-B16A-00C0F0283628}": [
+"@=\"IProgressBarEvents\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{35053A21-8589-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{35053A21-8589-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{35053A21-8589-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{3B7C8862-D78F-101B-B9B5-04021C009402}": [
+"@=\"DRichTextEvents\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{3B7C8862-D78F-101B-B9B5-04021C009402}\\\\ProxyStubClsid": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{3B7C8862-D78F-101B-B9B5-04021C009402}\\\\ProxyStubClsid32": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{3B7C8862-D78F-101B-B9B5-04021C009402}\\\\TypeLib": [
+"@=\"{3B7C8863-D78F-101B-B9B5-04021C009402}\"",
+"\"Version\"=\"1.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{66833FE4-8583-11D1-B16A-00C0F0283628}": [
+"@=\"IToolbar\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{66833FE4-8583-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{66833FE4-8583-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{66833FE4-8583-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{66833FE5-8583-11D1-B16A-00C0F0283628}": [
+"@=\"IToolbarEvents\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{66833FE5-8583-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{66833FE5-8583-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{66833FE5-8583-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{66833FE7-8583-11D1-B16A-00C0F0283628}": [
+"@=\"IButtons\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{66833FE7-8583-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{66833FE7-8583-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{66833FE7-8583-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{66833FE9-8583-11D1-B16A-00C0F0283628}": [
+"@=\"IButton\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{66833FE9-8583-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{66833FE9-8583-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{66833FE9-8583-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{66833FEB-8583-11D1-B16A-00C0F0283628}": [
+"@=\"IButtonMenus\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{66833FEB-8583-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{66833FEB-8583-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{66833FEB-8583-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{66833FED-8583-11D1-B16A-00C0F0283628}": [
+"@=\"IButtonMenu\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{66833FED-8583-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{66833FED-8583-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{66833FED-8583-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{859321D0-3FD1-11CF-8981-00AA00688B10}": [
+"@=\"IOLEObjects\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{859321D0-3FD1-11CF-8981-00AA00688B10}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{859321D0-3FD1-11CF-8981-00AA00688B10}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{859321D0-3FD1-11CF-8981-00AA00688B10}\\\\TypeLib": [
+"@=\"{3B7C8863-D78F-101B-B9B5-04021C009402}\"",
+"\"Version\"=\"1.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{8E3867A1-8586-11D1-B16A-00C0F0283628}": [
+"@=\"IStatusBar\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{8E3867A1-8586-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{8E3867A1-8586-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{8E3867A1-8586-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{8E3867A2-8586-11D1-B16A-00C0F0283628}": [
+"@=\"IStatusBarEvents\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{8E3867A2-8586-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{8E3867A2-8586-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{8E3867A2-8586-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{8E3867A4-8586-11D1-B16A-00C0F0283628}": [
+"@=\"IPanels\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{8E3867A4-8586-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{8E3867A4-8586-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{8E3867A4-8586-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{8E3867AA-8586-11D1-B16A-00C0F0283628}": [
+"@=\"IPanel\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{8E3867AA-8586-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{8E3867AA-8586-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{8E3867AA-8586-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{9F76FF0F-8E92-11D1-1515-00C04FC2C313}": [
+"@=\"DirectPlayVoiceServer8\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{9F76FF0F-8E92-11D1-1515-00C04FC2C313}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{9F76FF0F-8E92-11D1-1515-00C04FC2C313}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{9F76FF0F-8E92-11D1-1515-00C04FC2C313}\\\\TypeLib": [
+"@=\"{E1211242-8E94-11D1-8808-00C04FC2C603}\"",
+"\"Version\"=\"1.0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{9F76FF0F-8E92-11D1-1515-00C04FC2C314}": [
+"@=\"DirectPlayVoiceTest8\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{9F76FF0F-8E92-11D1-1515-00C04FC2C314}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{9F76FF0F-8E92-11D1-1515-00C04FC2C314}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{9F76FF0F-8E92-11D1-1515-00C04FC2C314}\\\\TypeLib": [
+"@=\"{E1211242-8E94-11D1-8808-00C04FC2C603}\"",
+"\"Version\"=\"1.0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F049-858B-11D1-B16A-00C0F0283628}": [
+"@=\"IListView\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F049-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F049-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F049-858B-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F04A-858B-11D1-B16A-00C0F0283628}": [
+"@=\"ListViewEvents\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F04A-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F04A-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F04A-858B-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F04C-858B-11D1-B16A-00C0F0283628}": [
+"@=\"IListItems\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F04C-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F04C-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F04C-858B-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F04E-858B-11D1-B16A-00C0F0283628}": [
+"@=\"IListItem\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F04E-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F04E-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F04E-858B-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F050-858B-11D1-B16A-00C0F0283628}": [
+"@=\"IColumnHeaders\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F050-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F050-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F050-858B-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F051-858B-11D1-B16A-00C0F0283628}": [
+"@=\"IColumnHeader\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F051-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F051-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F051-858B-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F053-858B-11D1-B16A-00C0F0283628}": [
+"@=\"IListSubItems\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F053-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F053-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F053-858B-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F055-858B-11D1-B16A-00C0F0283628}": [
+"@=\"IListSubItem\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F055-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F055-858B-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{BDD1F055-858B-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{C74190B4-8589-11D1-B16A-00C0F0283628}": [
+"@=\"ITreeView\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{C74190B4-8589-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{C74190B4-8589-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{C74190B4-8589-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{C74190B5-8589-11D1-B16A-00C0F0283628}": [
+"@=\"ITreeViewEvents\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{C74190B5-8589-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{C74190B5-8589-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{C74190B5-8589-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{C74190B7-8589-11D1-B16A-00C0F0283628}": [
+"@=\"INodes\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{C74190B7-8589-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{C74190B7-8589-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{C74190B7-8589-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{C74190B8-8589-11D1-B16A-00C0F0283628}": [
+"@=\"INode\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{C74190B8-8589-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{C74190B8-8589-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{C74190B8-8589-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{C8A3DC00-8593-11D1-B16A-00C0F0283628}": [
+"@=\"IControls\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{C8A3DC00-8593-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{C8A3DC00-8593-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{C8A3DC00-8593-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{D1CA9B18-9ED2-43B5-8759-7A5C892D4C5C}": [
+"@=\"DirectXEvent8\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{D1CA9B18-9ED2-43B5-8759-7A5C892D4C5C}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{D1CA9B18-9ED2-43B5-8759-7A5C892D4C5C}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{D1CA9B18-9ED2-43B5-8759-7A5C892D4C5C}\\\\TypeLib": [
+"@=\"{E1211242-8E94-11D1-8808-00C04FC2C603}\"",
+"\"Version\"=\"1.0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{DD9DA660-8594-11D1-B16A-00C0F0283628}": [
+"@=\"IComboItem\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{DD9DA660-8594-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{DD9DA660-8594-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{DD9DA660-8594-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{DD9DA662-8594-11D1-B16A-00C0F0283628}": [
+"@=\"IComboItems\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{DD9DA662-8594-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{DD9DA662-8594-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{DD9DA662-8594-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{DD9DA664-8594-11D1-B16A-00C0F0283628}": [
+"@=\"IImageCombo\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{DD9DA664-8594-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{DD9DA664-8594-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{DD9DA664-8594-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{DD9DA665-8594-11D1-B16A-00C0F0283628}": [
+"@=\"DImageComboEvents\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{DD9DA665-8594-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{DD9DA665-8594-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{DD9DA665-8594-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{E9A5593C-CAB0-11D1-8C0B-0000F8754DA1}": [
+"@=\"IRichText\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{E9A5593C-CAB0-11D1-8C0B-0000F8754DA1}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{E9A5593C-CAB0-11D1-8C0B-0000F8754DA1}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{E9A5593C-CAB0-11D1-8C0B-0000F8754DA1}\\\\TypeLib": [
+"@=\"{3B7C8863-D78F-101B-B9B5-04021C009402}\"",
+"\"Version\"=\"1.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{ED117630-4090-11CF-8981-00AA00688B10}": [
+"@=\"IOLEObject\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{ED117630-4090-11CF-8981-00AA00688B10}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{ED117630-4090-11CF-8981-00AA00688B10}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{ED117630-4090-11CF-8981-00AA00688B10}\\\\TypeLib": [
+"@=\"{3B7C8863-D78F-101B-B9B5-04021C009402}\"",
+"\"Version\"=\"1.2\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{EF390476-6EA0-4AD3-9EA3-768DCB68038D}": [
+"@=\"DirectPlay8LobbiedApplication\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{EF390476-6EA0-4AD3-9EA3-768DCB68038D}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{EF390476-6EA0-4AD3-9EA3-768DCB68038D}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{EF390476-6EA0-4AD3-9EA3-768DCB68038D}\\\\TypeLib": [
+"@=\"{E1211242-8E94-11D1-8808-00C04FC2C603}\"",
+"\"Version\"=\"1.0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{F08DF952-8592-11D1-B16A-00C0F0283628}": [
+"@=\"ISlider\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{F08DF952-8592-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{F08DF952-8592-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{F08DF952-8592-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{F08DF953-8592-11D1-B16A-00C0F0283628}": [
+"@=\"ISliderEvents\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{F08DF953-8592-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{F08DF953-8592-11D1-B16A-00C0F0283628}\\\\ProxyStubClsid32": [
+"@=\"{00020420-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{F08DF953-8592-11D1-B16A-00C0F0283628}\\\\TypeLib": [
+"@=\"{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}\"",
+"\"Version\"=\"2.1\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{F794A01F-2A0D-46A8-9CEF-D5678A413BEF}": [
+"@=\"DirectPlay8LobbyEvent\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{F794A01F-2A0D-46A8-9CEF-D5678A413BEF}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{F794A01F-2A0D-46A8-9CEF-D5678A413BEF}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{F794A01F-2A0D-46A8-9CEF-D5678A413BEF}\\\\TypeLib": [
+"@=\"{E1211242-8E94-11D1-8808-00C04FC2C603}\"",
+"\"Version\"=\"1.0\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{F9DCCD1D-E6B9-45ED-B3E2-C32414C71FA4}": [
+"@=\"DirectPlay8Event\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{F9DCCD1D-E6B9-45ED-B3E2-C32414C71FA4}\\\\ProxyStubClsid": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{F9DCCD1D-E6B9-45ED-B3E2-C32414C71FA4}\\\\ProxyStubClsid32": [
+"@=\"{00020424-0000-0000-C000-000000000046}\""
+],
+"Software\\\\Classes\\\\Wow6432Node\\\\Interface\\\\{F9DCCD1D-E6B9-45ED-B3E2-C32414C71FA4}\\\\TypeLib": [
+"@=\"{E1211242-8E94-11D1-8808-00C04FC2C603}\"",
+"\"Version\"=\"1.0\""
+]
+}
