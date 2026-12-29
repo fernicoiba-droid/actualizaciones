@@ -1,7 +1,7 @@
 'Oso: NO USEN EL ESCUDO 2 (Es "No Animar" ^^)
 
 [INIT]
-NumEscudos=32
+NumEscudos=36
 
 [ESC1]
 Dir1=4727 'norte
@@ -187,3 +187,27 @@ Dir1=35170
 Dir2=35176
 Dir3=35183
 Dir4=35189
+
+[ESC33]
+Dir1=35860
+Dir2=35866
+Dir3=35873
+Dir4=35879
+
+[ESC34]
+Dir1=35887
+Dir2=35893
+Dir3=35900
+Dir4=35906
+
+[ESC35]
+Dir1=36228
+Dir2=36234
+Dir3=36241
+Dir4=36247
+
+[ESC36]
+Dir1=36255
+Dir2=36261
+Dir3=36268
+Dir4=36274
