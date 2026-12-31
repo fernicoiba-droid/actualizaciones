@@ -1,0 +1,78 @@
+' Lo que cuenta la ventana de El Viajero. Se puede editar con el Bloc de notas.
+' Mapas: en cuales aparece el cartel con el nombre. Punto: donde esta en el mapa dibujado.
+
+[1]
+Nombre=Ullathorpe
+Mapas=1
+Punto=96,291
+Historia=Fue parte del Reino de Banderbill hasta que la Guerra trajo la Plaga. Desde entonces es una aldea libre, donde se cruzan todos los caminos de Arkhan y se compra y se vende de todo. Bajo sus calles, unas catacumbas llegan hasta Nix. El pregonero grita contra el alcalde, y nadie se anima a preguntarle por qué.
+Hay=Comercios, banco, sacerdote y misiones diarias
+Cerca=Catacumbas, Minas de Plata y Cordillera de Zeus
+
+[2]
+Nombre=Nix
+Mapas=34
+Punto=74,377
+Historia=Cuando Banderbill retiró a sus guardias, los pescadores se quedaron con la ciudad y la hicieron libre. Acá nació Jennifer, la gitana que llegó a diosa y dio su vida contra los dioses malignos. En el muelle todavía recuerdan a Altair, que pescaba de noche para darles de comer a los recién llegados.
+Hay=Comercios, banco, sacerdote y buena pesca
+Cerca=Minas de Hierro, Mausoleo y Dungeon Dragón
+
+[3]
+Nombre=Banderbill
+Mapas=59,60
+Punto=96,75
+Historia=Capital del Imperio y casa de la Armada Real. En su trono se sienta Tancredo de Hauteville. El rey anterior, Alarnick, jura que se lo robó. La Guardia Imperial recorre las calles y no perdona a ningún criminal. Junto a la gran estatua descansan los héroes que la defendieron.
+Hay=Enlistarse en la Armada Real y sastrería real
+Cerca=Dungeon Marabel, Ducto de escape y Laberinto Oscuro
+Aviso=Si sos criminal, la guardia te ataca
+
+[4]
+Nombre=Lindos
+Mapas=62,64
+Punto=308,291
+Historia=Un puñado de islas unidas por puentes de madera, tan lejos del continente que la Guerra nunca la encontró. Al sur, cruzando el último puente, se alza la abadía. Los monjes tocan la campana cuando un barco se pierde, y dicen que alguna vez sonó sin que nadie tirara de la soga.
+Hay=Comercios, banco, sacerdote y la abadía
+Cerca=Pirámide, Dungeon Veriil y Dungeon Inferno
+
+[5]
+Nombre=Arghal
+Mapas=196
+Punto=181,97
+Historia=Los carteles del camino la llaman la ciudad mística. En su corazón funciona la escuela de magia más vieja de Arkhan, y enfrente la taberna más famosa: los que reprueban en una terminan en la otra. Las fuentes de los jardines nunca se congelaron, ni siquiera en el peor invierno.
+Hay=Escuela de magia, taberna, banco y sacerdote
+Cerca=Gotland y Caverna Helada, en barca
+
+[6]
+Nombre=Arkhein
+Mapas=151
+Punto=159,420
+Historia=Al sur de todo, las fuentes de Arkhein no tienen agua: tienen lava. Un demonio recluta desde acá a la Legión Oscura en nombre del Hombre Oscuro, y los golems vigilan las esquinas. Adentro de sus muros, igual que en todas partes, la gente cocina, comercia y saluda al pasar.
+Hay=Enlistarse en la Legión Oscura y armaduras legionarias
+Cerca=Dungeon Dragón y las islas del sur
+Aviso=Si sos ciudadano, los guardias te atacan
+
+[7]
+Nombre=Ciudad Perdida
+Mapas=171
+Punto=244,269
+Historia=Una mañana sus habitantes ya no estaban. Las mesas quedaron servidas y las puertas, abiertas. Nadie sabe cómo se llamaba. Después llegaron sastres de todas las razas y pusieron sus tiendas entre las casas vacías. Dicen que de noche barren la vereda y a la mañana hay pisadas nuevas.
+Hay=Ropa para elfos, enanos, gnomos, drows y humanos
+Cerca=El desierto, cruzando el mar
+Aviso=Zona insegura: te pueden atacar
+
+[8]
+Nombre=Gotland
+Mapas=296
+Punto=223,32
+Historia=La ciudad más fría del mundo. Sus vecinos cuidan un fuego que no se apaga desde el primer invierno, porque creen que es una chispa de la espada con la que nació Arkhan. En la nieve del este duerme Hydra. Los chicos aprenden a contar con sus cabezas.
+Hay=Comercios, banco, sacerdote y pescadores
+Cerca=Caverna Helada, donde vive Hydra
+
+[9]
+Nombre=Nueva Esperanza
+Mapas=112
+Punto=308,398
+Historia=La fundaron los que escaparon de la Plaga con lo puesto. El nombre se lo pusieron el primer día, y el segundo llegaron los piratas. Es un laberinto de islotes, palmeras y puentecitos donde la única ley es correr más rápido. Igual, nadie quiere irse.
+Hay=Comercios, banco y sacerdote
+Cerca=Islotes con bandidos, asesinos y piratas
+Aviso=Zona insegura: te pueden atacar
